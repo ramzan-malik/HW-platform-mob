@@ -1,0 +1,74 @@
+{
+  "uid" : "a6432534a4df3e97",
+  "name" : "test_my_identity_verification",
+  "fullName" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp#test_my_identity_verification",
+  "historyId" : "15cb72e275b2233ca37ea8b87f5819e6",
+  "time" : {
+    "start" : 1717246435796,
+    "stop" : 1717246501048,
+    "duration" : 65252
+  },
+  "status" : "failed",
+  "statusMessage" : "Failed:  An Exception Occurred: Message: \nStacktrace:\n0   chromedriver                        0x00000001049e46b8 chromedriver + 6149816\n1   chromedriver                        0x00000001049dbcda chromedriver + 6114522\n2   chromedriver                        0x0000000104468d5c chromedriver + 400732\n3   chromedriver                        0x00000001044b5aa5 chromedriver + 715429\n4   chromedriver                        0x00000001044b5bf1 chromedriver + 715761\n5   chromedriver                        0x00000001044fadd4 chromedriver + 998868\n6   chromedriver                        0x00000001044d8cdd chromedriver + 859357\n7   chromedriver                        0x00000001044f80db chromedriver + 987355\n8   chromedriver                        0x00000001044d8a53 chromedriver + 858707\n9   chromedriver                        0x00000001044a86d5 chromedriver + 661205\n10  chromedriver                        0x00000001044a8f6e chromedriver + 663406\n11  chromedriver                        0x00000001049a5cf0 chromedriver + 5893360\n12  chromedriver                        0x00000001049ab4bc chromedriver + 5915836\n13  chromedriver                        0x00000001049878b4 chromedriver + 5769396\n14  chromedriver                        0x00000001049abf89 chromedriver + 5918601\n15  chromedriver                        0x0000000104978ec4 chromedriver + 5709508\n16  chromedriver                        0x00000001049cc008 chromedriver + 6049800\n17  chromedriver                        0x00000001049cc1c7 chromedriver + 6050247\n18  chromedriver                        0x00000001049db88e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+  "statusTrace" : "self = <testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_identity_verification.TestRgressionVerification object at 0x107d112d0>\n\n    def test_regression_verification(self):\n    \n        try:\n            global verificationdoc\n            verificationdoc = IdentityVerification(self.driver)\n            login = Login(self.driver)\n            base_class = BaseClass()\n            all_menu = AllMenu(self.driver)\n            action = ActionChains(self.driver)\n    \n            all_menu.menu_icon().click()\n            time.sleep(2)\n            all_menu.user_profile().click()\n            time.sleep(2)\n            all_menu.profile_verification().click()\n    \n            assert \"Identity Verification\" in \"//h4[contains(.,'Identity Verification')]\"\n            print(\"Successfully landed on Identity Verification\")\n            time.sleep(3)\n    \n            try:\n                wait = WebDriverWait(self.driver, 5)\n                wait.until(EC.presence_of_element_located((By.XPATH, \"//div[@class='modal-container rounded-card']\")))\n                verificationdoc.verification_ok_btn().click()\n                time.sleep(2)\n            except:\n                print(\"Already on Identity Verification Screen\")\n    \n            time.sleep(2)\n            self.driver.execute_script(\"window.scrollTo(0, 200);\")\n            time.sleep(3)\n            verificationdoc.verification_document_upload().send_keys(\n                \"//Users//mac/Desktop//Tab_designs_review//monday_attachments//iPad Pro 12.9in – 1.png\")\n            time.sleep(2)\n            verificationdoc.verification_save_btn().click()\n            wait = WebDriverWait(self.driver, 5)\n>           wait.until(EC.presence_of_element_located((By.XPATH, \"//h5[contains(.,'Document Verified')]\")))\n\ntestcases/testcases_IU_side/testcases_regression_IU_side/test_regression_identity_verification.py:57: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <selenium.webdriver.support.wait.WebDriverWait (session=\"f0d9b9f56db86b2e149775ce10581dc0\")>\nmethod = <function presence_of_element_located.<locals>._predicate at 0x107d08180>, message = ''\n\n    def until(self, method: Callable[[D], Union[Literal[False], T]], message: str = \"\") -> T:\n        \"\"\"Calls the method provided with the driver as an argument until the \\\n        return value does not evaluate to ``False``.\n    \n        :param method: callable(WebDriver)\n        :param message: optional message for :exc:`TimeoutException`\n        :returns: the result of the last call to `method`\n        :raises: :exc:`selenium.common.exceptions.TimeoutException` if timeout occurs\n        \"\"\"\n        screen = None\n        stacktrace = None\n    \n        end_time = time.monotonic() + self._timeout\n        while True:\n            try:\n                value = method(self._driver)\n                if value:\n                    return value\n            except self._ignored_exceptions as exc:\n                screen = getattr(exc, \"screen\", None)\n                stacktrace = getattr(exc, \"stacktrace\", None)\n            time.sleep(self._poll)\n            if time.monotonic() > end_time:\n                break\n>       raise TimeoutException(message, screen, stacktrace)\nE       selenium.common.exceptions.TimeoutException: Message: \nE       Stacktrace:\nE       0   chromedriver                        0x00000001049e46b8 chromedriver + 6149816\nE       1   chromedriver                        0x00000001049dbcda chromedriver + 6114522\nE       2   chromedriver                        0x0000000104468d5c chromedriver + 400732\nE       3   chromedriver                        0x00000001044b5aa5 chromedriver + 715429\nE       4   chromedriver                        0x00000001044b5bf1 chromedriver + 715761\nE       5   chromedriver                        0x00000001044fadd4 chromedriver + 998868\nE       6   chromedriver                        0x00000001044d8cdd chromedriver + 859357\nE       7   chromedriver                        0x00000001044f80db chromedriver + 987355\nE       8   chromedriver                        0x00000001044d8a53 chromedriver + 858707\nE       9   chromedriver                        0x00000001044a86d5 chromedriver + 661205\nE       10  chromedriver                        0x00000001044a8f6e chromedriver + 663406\nE       11  chromedriver                        0x00000001049a5cf0 chromedriver + 5893360\nE       12  chromedriver                        0x00000001049ab4bc chromedriver + 5915836\nE       13  chromedriver                        0x00000001049878b4 chromedriver + 5769396\nE       14  chromedriver                        0x00000001049abf89 chromedriver + 5918601\nE       15  chromedriver                        0x0000000104978ec4 chromedriver + 5709508\nE       16  chromedriver                        0x00000001049cc008 chromedriver + 6049800\nE       17  chromedriver                        0x00000001049cc1c7 chromedriver + 6050247\nE       18  chromedriver                        0x00000001049db88e chromedriver + 6113422\nE       19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\nE       20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15\n\nvenv/lib/python3.11/site-packages/selenium/webdriver/support/wait.py:105: TimeoutException\n\nDuring handling of the above exception, another exception occurred:\n\nself = <testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp object at 0x107d7dbd0>\n\n    def test_my_identity_verification(self):\n        print(\"Verifying Documents Uploading for verification\")\n        my_purchases = TestRgressionVerification(self.driver)\n>       my_purchases.test_regression_verification()\n\ntestcases/testcases_IU_side/testcases_regression_IU_side/test_regression_complete_flow.py:157: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_identity_verification.TestRgressionVerification object at 0x107d112d0>\n\n    def test_regression_verification(self):\n    \n        try:\n            global verificationdoc\n            verificationdoc = IdentityVerification(self.driver)\n            login = Login(self.driver)\n            base_class = BaseClass()\n            all_menu = AllMenu(self.driver)\n            action = ActionChains(self.driver)\n    \n            all_menu.menu_icon().click()\n            time.sleep(2)\n            all_menu.user_profile().click()\n            time.sleep(2)\n            all_menu.profile_verification().click()\n    \n            assert \"Identity Verification\" in \"//h4[contains(.,'Identity Verification')]\"\n            print(\"Successfully landed on Identity Verification\")\n            time.sleep(3)\n    \n            try:\n                wait = WebDriverWait(self.driver, 5)\n                wait.until(EC.presence_of_element_located((By.XPATH, \"//div[@class='modal-container rounded-card']\")))\n                verificationdoc.verification_ok_btn().click()\n                time.sleep(2)\n            except:\n                print(\"Already on Identity Verification Screen\")\n    \n            time.sleep(2)\n            self.driver.execute_script(\"window.scrollTo(0, 200);\")\n            time.sleep(3)\n            verificationdoc.verification_document_upload().send_keys(\n                \"//Users//mac/Desktop//Tab_designs_review//monday_attachments//iPad Pro 12.9in – 1.png\")\n            time.sleep(2)\n            verificationdoc.verification_save_btn().click()\n            wait = WebDriverWait(self.driver, 5)\n            wait.until(EC.presence_of_element_located((By.XPATH, \"//h5[contains(.,'Document Verified')]\")))\n            print(\"Document Successfully Uploaded\")\n    \n        except Exception as e:\n>           pytest.fail(f\" An Exception Occurred: {e}\")\nE           Failed:  An Exception Occurred: Message: \nE           Stacktrace:\nE           0   chromedriver                        0x00000001049e46b8 chromedriver + 6149816\nE           1   chromedriver                        0x00000001049dbcda chromedriver + 6114522\nE           2   chromedriver                        0x0000000104468d5c chromedriver + 400732\nE           3   chromedriver                        0x00000001044b5aa5 chromedriver + 715429\nE           4   chromedriver                        0x00000001044b5bf1 chromedriver + 715761\nE           5   chromedriver                        0x00000001044fadd4 chromedriver + 998868\nE           6   chromedriver                        0x00000001044d8cdd chromedriver + 859357\nE           7   chromedriver                        0x00000001044f80db chromedriver + 987355\nE           8   chromedriver                        0x00000001044d8a53 chromedriver + 858707\nE           9   chromedriver                        0x00000001044a86d5 chromedriver + 661205\nE           10  chromedriver                        0x00000001044a8f6e chromedriver + 663406\nE           11  chromedriver                        0x00000001049a5cf0 chromedriver + 5893360\nE           12  chromedriver                        0x00000001049ab4bc chromedriver + 5915836\nE           13  chromedriver                        0x00000001049878b4 chromedriver + 5769396\nE           14  chromedriver                        0x00000001049abf89 chromedriver + 5918601\nE           15  chromedriver                        0x0000000104978ec4 chromedriver + 5709508\nE           16  chromedriver                        0x00000001049cc008 chromedriver + 6049800\nE           17  chromedriver                        0x00000001049cc1c7 chromedriver + 6050247\nE           18  chromedriver                        0x00000001049db88e chromedriver + 6113422\nE           19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\nE           20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15\n\ntestcases/testcases_IU_side/testcases_regression_IU_side/test_regression_identity_verification.py:61: Failed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1717246237992,
+      "stop" : 1717246244420,
+      "duration" : 6428
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_regression_complete_flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRegressionSignUp"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "5031-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "a6432534a4df3e97.json",
+  "parameterValues" : [ ]
+}

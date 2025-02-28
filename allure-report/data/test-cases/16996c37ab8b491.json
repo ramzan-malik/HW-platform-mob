@@ -1,0 +1,74 @@
+{
+  "uid" : "16996c37ab8b491",
+  "name" : "test_my_profile",
+  "fullName" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp#test_my_profile",
+  "historyId" : "cca55146c848e66fb17de731bf8fd840",
+  "time" : {
+    "start" : 1717225380053,
+    "stop" : 1717225380053,
+    "duration" : 0
+  },
+  "status" : "broken",
+  "statusMessage" : "AttributeError: 'TestRegressionUserProfile' object has no attribute 'test_regression_user_profile'",
+  "statusTrace" : "self = <testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp object at 0x1113cce90>\n\n        # mylogin.test_user_profile_update()\n    \n    \n>   def test_my_profile(self):\nE   AttributeError: 'TestRegressionUserProfile' object has no attribute 'test_regression_user_profile'\n\ntestcases/testcases_IU_side/testcases_regression_IU_side/test_regression_complete_flow.py:141: AttributeError",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1717225295271,
+      "stop" : 1717225326718,
+      "duration" : 31447
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_regression_complete_flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRegressionSignUp"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "1418-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "16996c37ab8b491.json",
+  "parameterValues" : [ ]
+}

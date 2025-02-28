@@ -1,0 +1,187 @@
+{
+  "uid" : "63dfef3e98ca178c",
+  "name" : "test_cards[get_mylogindata0]",
+  "fullName" : "testcases.testcases_IU_side.test_cards.TestCards#test_cards",
+  "historyId" : "02f2d7db9e4b650ed0494bad8f95d8f8",
+  "time" : {
+    "start" : 1716915137938,
+    "stop" : 1716915535640,
+    "duration" : 397702
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1716915120695,
+      "stop" : 1716915137936,
+      "duration" : 17241
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  }, {
+    "name" : "get_mylogindata",
+    "time" : {
+      "start" : 1716915137936,
+      "stop" : 1716915137937,
+      "duration" : 1
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "e603652ba371d261",
+      "name" : "log",
+      "source" : "e603652ba371d261.txt",
+      "type" : "text/plain",
+      "size" : 56
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_cards"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCards"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "4176-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.test_cards"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "get_mylogindata",
+    "value" : "('qa_automation83', 'Admin@12345')"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "f27c3c4f2b37c511",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716839184345,
+        "stop" : 1716839567061,
+        "duration" : 382716
+      }
+    }, {
+      "uid" : "7e646d0c4ab39de9",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//input[@name='cardnumber']\"}\n  (Session info: chrome=125.0.6422.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x000000010b10e6c8 chromedriver + 6149832\n1   chromedriver                        0x000000010b105cea chromedriver + 6114538\n2   chromedriver                        0x000000010ab92d5c chromedriver + 400732\n3   chromedriver                        0x000000010abdfaa5 chromedriver + 715429\n4   chromedriver                        0x000000010abdfbf1 chromedriver + 715761\n5   chromedriver                        0x000000010ac24dd4 chromedriver + 998868\n6   chromedriver                        0x000000010ac02cdd chromedriver + 859357\n7   chromedriver                        0x000000010ac220db chromedriver + 987355\n8   chromedriver                        0x000000010ac02a53 chromedriver + 858707\n9   chromedriver                        0x000000010abd26d5 chromedriver + 661205\n10  chromedriver                        0x000000010abd2f6e chromedriver + 663406\n11  chromedriver                        0x000000010b0cfd00 chromedriver + 5893376\n12  chromedriver                        0x000000010b0d54cc chromedriver + 5915852\n13  chromedriver                        0x000000010b0b18c4 chromedriver + 5769412\n14  chromedriver                        0x000000010b0d5f99 chromedriver + 5918617\n15  chromedriver                        0x000000010b0a2ed4 chromedriver + 5709524\n16  chromedriver                        0x000000010b0f6018 chromedriver + 6049816\n17  chromedriver                        0x000000010b0f61d7 chromedriver + 6050263\n18  chromedriver                        0x000000010b10589e chromedriver + 6113438\n19  libsystem_pthread.dylib             0x00007ff80873a18b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff808735ae3 thread_start + 15",
+      "time" : {
+        "start" : 1716838592139,
+        "stop" : 1716838978676,
+        "duration" : 386537
+      }
+    }, {
+      "uid" : "8fc802d85f21b051",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//input[@name='cardnumber']\"}\n  (Session info: chrome=125.0.6422.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x000000010ab396c8 chromedriver + 6149832\n1   chromedriver                        0x000000010ab30cea chromedriver + 6114538\n2   chromedriver                        0x000000010a5bdd5c chromedriver + 400732\n3   chromedriver                        0x000000010a60aaa5 chromedriver + 715429\n4   chromedriver                        0x000000010a60abf1 chromedriver + 715761\n5   chromedriver                        0x000000010a64fdd4 chromedriver + 998868\n6   chromedriver                        0x000000010a62dcdd chromedriver + 859357\n7   chromedriver                        0x000000010a64d0db chromedriver + 987355\n8   chromedriver                        0x000000010a62da53 chromedriver + 858707\n9   chromedriver                        0x000000010a5fd6d5 chromedriver + 661205\n10  chromedriver                        0x000000010a5fdf6e chromedriver + 663406\n11  chromedriver                        0x000000010aafad00 chromedriver + 5893376\n12  chromedriver                        0x000000010ab004cc chromedriver + 5915852\n13  chromedriver                        0x000000010aadc8c4 chromedriver + 5769412\n14  chromedriver                        0x000000010ab00f99 chromedriver + 5918617\n15  chromedriver                        0x000000010aacded4 chromedriver + 5709524\n16  chromedriver                        0x000000010ab21018 chromedriver + 6049816\n17  chromedriver                        0x000000010ab211d7 chromedriver + 6050263\n18  chromedriver                        0x000000010ab3089e chromedriver + 6113438\n19  libsystem_pthread.dylib             0x00007ff80873a18b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff808735ae3 thread_start + 15",
+      "time" : {
+        "start" : 1716838349980,
+        "stop" : 1716838505773,
+        "duration" : 155793
+      }
+    }, {
+      "uid" : "572e117103d997a0",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,'Add Card')]\"}\n  (Session info: chrome=125.0.6422.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x00000001089946c8 chromedriver + 6149832\n1   chromedriver                        0x000000010898bcea chromedriver + 6114538\n2   chromedriver                        0x0000000108418d5c chromedriver + 400732\n3   chromedriver                        0x0000000108465aa5 chromedriver + 715429\n4   chromedriver                        0x0000000108465bf1 chromedriver + 715761\n5   chromedriver                        0x00000001084aadd4 chromedriver + 998868\n6   chromedriver                        0x0000000108488cdd chromedriver + 859357\n7   chromedriver                        0x00000001084a80db chromedriver + 987355\n8   chromedriver                        0x0000000108488a53 chromedriver + 858707\n9   chromedriver                        0x00000001084586d5 chromedriver + 661205\n10  chromedriver                        0x0000000108458f6e chromedriver + 663406\n11  chromedriver                        0x0000000108955d00 chromedriver + 5893376\n12  chromedriver                        0x000000010895b4cc chromedriver + 5915852\n13  chromedriver                        0x00000001089378c4 chromedriver + 5769412\n14  chromedriver                        0x000000010895bf99 chromedriver + 5918617\n15  chromedriver                        0x0000000108928ed4 chromedriver + 5709524\n16  chromedriver                        0x000000010897c018 chromedriver + 6049816\n17  chromedriver                        0x000000010897c1d7 chromedriver + 6050263\n18  chromedriver                        0x000000010898b89e chromedriver + 6113438\n19  libsystem_pthread.dylib             0x00007ff80873a18b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff808735ae3 thread_start + 15",
+      "time" : {
+        "start" : 1716838109943,
+        "stop" : 1716838309415,
+        "duration" : 199472
+      }
+    }, {
+      "uid" : "c5cb44201d74f256",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,'Add Card')]\"}\n  (Session info: chrome=125.0.6422.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x00000001036006c8 chromedriver + 6149832\n1   chromedriver                        0x00000001035f7cea chromedriver + 6114538\n2   chromedriver                        0x0000000103084d5c chromedriver + 400732\n3   chromedriver                        0x00000001030d1aa5 chromedriver + 715429\n4   chromedriver                        0x00000001030d1bf1 chromedriver + 715761\n5   chromedriver                        0x0000000103116dd4 chromedriver + 998868\n6   chromedriver                        0x00000001030f4cdd chromedriver + 859357\n7   chromedriver                        0x00000001031140db chromedriver + 987355\n8   chromedriver                        0x00000001030f4a53 chromedriver + 858707\n9   chromedriver                        0x00000001030c46d5 chromedriver + 661205\n10  chromedriver                        0x00000001030c4f6e chromedriver + 663406\n11  chromedriver                        0x00000001035c1d00 chromedriver + 5893376\n12  chromedriver                        0x00000001035c74cc chromedriver + 5915852\n13  chromedriver                        0x00000001035a38c4 chromedriver + 5769412\n14  chromedriver                        0x00000001035c7f99 chromedriver + 5918617\n15  chromedriver                        0x0000000103594ed4 chromedriver + 5709524\n16  chromedriver                        0x00000001035e8018 chromedriver + 6049816\n17  chromedriver                        0x00000001035e81d7 chromedriver + 6050263\n18  chromedriver                        0x00000001035f789e chromedriver + 6113438\n19  libsystem_pthread.dylib             0x00007ff80873a18b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff808735ae3 thread_start + 15",
+      "time" : {
+        "start" : 1716837777489,
+        "stop" : 1716837980071,
+        "duration" : 202582
+      }
+    }, {
+      "uid" : "4c350d93e7e99de6",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716556265084,
+        "stop" : 1716556606711,
+        "duration" : 341627
+      }
+    }, {
+      "uid" : "c8bfe09ca76e9071",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,'Add Card')]\"}\n  (Session info: chrome=124.0.6367.210); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x0000000102ca5a78 chromedriver + 5216888\n1   chromedriver                        0x0000000102c9d6b3 chromedriver + 5183155\n2   chromedriver                        0x000000010280f527 chromedriver + 406823\n3   chromedriver                        0x000000010285aff2 chromedriver + 716786\n4   chromedriver                        0x000000010285b181 chromedriver + 717185\n5   chromedriver                        0x000000010289f1d4 chromedriver + 995796\n6   chromedriver                        0x000000010287d72d chromedriver + 857901\n7   chromedriver                        0x000000010289c6bf chromedriver + 984767\n8   chromedriver                        0x000000010287d4a3 chromedriver + 857251\n9   chromedriver                        0x000000010284dfe3 chromedriver + 663523\n10  chromedriver                        0x000000010284e92e chromedriver + 665902\n11  chromedriver                        0x0000000102c63990 chromedriver + 4946320\n12  chromedriver                        0x0000000102c69a44 chromedriver + 4971076\n13  chromedriver                        0x0000000102c4448e chromedriver + 4818062\n14  chromedriver                        0x0000000102c6a559 chromedriver + 4973913\n15  chromedriver                        0x0000000102c34714 chromedriver + 4753172\n16  chromedriver                        0x0000000102c8cc08 chromedriver + 5114888\n17  chromedriver                        0x0000000102c8cdc7 chromedriver + 5115335\n18  chromedriver                        0x0000000102c9d2d3 chromedriver + 5182163\n19  libsystem_pthread.dylib             0x00007ff80221218b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff80220dae3 thread_start + 15",
+      "time" : {
+        "start" : 1716469008174,
+        "stop" : 1716469232697,
+        "duration" : 224523
+      }
+    }, {
+      "uid" : "3c42616c5a8112e0",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,'Add Card')]\"}\n  (Session info: chrome=124.0.6367.210); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x0000000103853a78 chromedriver + 5216888\n1   chromedriver                        0x000000010384b6b3 chromedriver + 5183155\n2   chromedriver                        0x00000001033bd527 chromedriver + 406823\n3   chromedriver                        0x0000000103408ff2 chromedriver + 716786\n4   chromedriver                        0x0000000103409181 chromedriver + 717185\n5   chromedriver                        0x000000010344d1d4 chromedriver + 995796\n6   chromedriver                        0x000000010342b72d chromedriver + 857901\n7   chromedriver                        0x000000010344a6bf chromedriver + 984767\n8   chromedriver                        0x000000010342b4a3 chromedriver + 857251\n9   chromedriver                        0x00000001033fbfe3 chromedriver + 663523\n10  chromedriver                        0x00000001033fc92e chromedriver + 665902\n11  chromedriver                        0x0000000103811990 chromedriver + 4946320\n12  chromedriver                        0x0000000103817a44 chromedriver + 4971076\n13  chromedriver                        0x00000001037f248e chromedriver + 4818062\n14  chromedriver                        0x0000000103818559 chromedriver + 4973913\n15  chromedriver                        0x00000001037e2714 chromedriver + 4753172\n16  chromedriver                        0x000000010383ac08 chromedriver + 5114888\n17  chromedriver                        0x000000010383adc7 chromedriver + 5115335\n18  chromedriver                        0x000000010384b2d3 chromedriver + 5182163\n19  libsystem_pthread.dylib             0x00007ff8104fe18b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff8104f9ae3 thread_start + 15",
+      "time" : {
+        "start" : 1716406352643,
+        "stop" : 1716406603565,
+        "duration" : 250922
+      }
+    }, {
+      "uid" : "79343b2d72221cf3",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,'Add Card')]\"}\n  (Session info: chrome=124.0.6367.210); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x000000010c5c1a78 chromedriver + 5216888\n1   chromedriver                        0x000000010c5b96b3 chromedriver + 5183155\n2   chromedriver                        0x000000010c12b527 chromedriver + 406823\n3   chromedriver                        0x000000010c176ff2 chromedriver + 716786\n4   chromedriver                        0x000000010c177181 chromedriver + 717185\n5   chromedriver                        0x000000010c1bb1d4 chromedriver + 995796\n6   chromedriver                        0x000000010c19972d chromedriver + 857901\n7   chromedriver                        0x000000010c1b86bf chromedriver + 984767\n8   chromedriver                        0x000000010c1994a3 chromedriver + 857251\n9   chromedriver                        0x000000010c169fe3 chromedriver + 663523\n10  chromedriver                        0x000000010c16a92e chromedriver + 665902\n11  chromedriver                        0x000000010c57f990 chromedriver + 4946320\n12  chromedriver                        0x000000010c585a44 chromedriver + 4971076\n13  chromedriver                        0x000000010c56048e chromedriver + 4818062\n14  chromedriver                        0x000000010c586559 chromedriver + 4973913\n15  chromedriver                        0x000000010c550714 chromedriver + 4753172\n16  chromedriver                        0x000000010c5a8c08 chromedriver + 5114888\n17  chromedriver                        0x000000010c5a8dc7 chromedriver + 5115335\n18  chromedriver                        0x000000010c5b92d3 chromedriver + 5182163\n19  libsystem_pthread.dylib             0x00007ff8104fe18b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff8104f9ae3 thread_start + 15",
+      "time" : {
+        "start" : 1716406108098,
+        "stop" : 1716406331318,
+        "duration" : 223220
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "63dfef3e98ca178c.json",
+  "parameterValues" : [ "('qa_automation83', 'Admin@12345')" ]
+}

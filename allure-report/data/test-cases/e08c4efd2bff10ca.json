@@ -1,0 +1,277 @@
+{
+  "uid" : "e08c4efd2bff10ca",
+  "name" : "test_my_cards",
+  "fullName" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp#test_my_cards",
+  "historyId" : "181c46a3be2df39e2d565d136c2c8318",
+  "time" : {
+    "start" : 1717255918497,
+    "stop" : 1717256005156,
+    "duration" : 86659
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1717255723281,
+      "stop" : 1717255732336,
+      "duration" : 9055
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_regression_complete_flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRegressionSignUp"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "8353-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "6a66b9aa775ca21",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717251265694,
+        "stop" : 1717251352194,
+        "duration" : 86500
+      }
+    }, {
+      "uid" : "cb451c1ca132c3f3",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x0000000107f3e6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000107f35cda chromedriver + 6114522\n2   chromedriver                        0x00000001079c2d5c chromedriver + 400732\n3   chromedriver                        0x0000000107998294 chromedriver + 225940\n4   chromedriver                        0x0000000107a3b6fd chromedriver + 894717\n5   chromedriver                        0x0000000107a51a98 chromedriver + 985752\n6   chromedriver                        0x0000000107a32a53 chromedriver + 858707\n7   chromedriver                        0x0000000107a026d5 chromedriver + 661205\n8   chromedriver                        0x0000000107a02f6e chromedriver + 663406\n9   chromedriver                        0x0000000107effcf0 chromedriver + 5893360\n10  chromedriver                        0x0000000107f054bc chromedriver + 5915836\n11  chromedriver                        0x0000000107ee18b4 chromedriver + 5769396\n12  chromedriver                        0x0000000107f05f89 chromedriver + 5918601\n13  chromedriver                        0x0000000107ed2ec4 chromedriver + 5709508\n14  chromedriver                        0x0000000107f26008 chromedriver + 6049800\n15  chromedriver                        0x0000000107f261c7 chromedriver + 6050247\n16  chromedriver                        0x0000000107f3588e chromedriver + 6113422\n17  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717250964233,
+        "stop" : 1717250966235,
+        "duration" : 2002
+      }
+    }, {
+      "uid" : "257890adcf28e9b8",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x00000001054a86b8 chromedriver + 6149816\n1   chromedriver                        0x000000010549fcda chromedriver + 6114522\n2   chromedriver                        0x0000000104f2cd5c chromedriver + 400732\n3   chromedriver                        0x0000000104f02294 chromedriver + 225940\n4   chromedriver                        0x0000000104fa56fd chromedriver + 894717\n5   chromedriver                        0x0000000104fbba98 chromedriver + 985752\n6   chromedriver                        0x0000000104f9ca53 chromedriver + 858707\n7   chromedriver                        0x0000000104f6c6d5 chromedriver + 661205\n8   chromedriver                        0x0000000104f6cf6e chromedriver + 663406\n9   chromedriver                        0x0000000105469cf0 chromedriver + 5893360\n10  chromedriver                        0x000000010546f4bc chromedriver + 5915836\n11  chromedriver                        0x000000010544b8b4 chromedriver + 5769396\n12  chromedriver                        0x000000010546ff89 chromedriver + 5918601\n13  chromedriver                        0x000000010543cec4 chromedriver + 5709508\n14  chromedriver                        0x0000000105490008 chromedriver + 6049800\n15  chromedriver                        0x00000001054901c7 chromedriver + 6050247\n16  chromedriver                        0x000000010549f88e chromedriver + 6113422\n17  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717250845538,
+        "stop" : 1717250847543,
+        "duration" : 2005
+      }
+    }, {
+      "uid" : "9998a89f185ca28f",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <a data-v-6458af5a=\"\" href=\"/iu/profile/payment\" class=\"d-block invisible-border text-decoration-none cursor-pointer py-1 my-1\">...</a> is not clickable at point (250, 16). Other element would receive the click: <div data-v-526e72bb=\"\" class=\"container-fluid px-3 px-lg-1\">...</div>\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x00000001024bc6b8 chromedriver + 6149816\n1   chromedriver                        0x00000001024b3cda chromedriver + 6114522\n2   chromedriver                        0x0000000101f40d5c chromedriver + 400732\n3   chromedriver                        0x0000000101f94896 chromedriver + 743574\n4   chromedriver                        0x0000000101f926c3 chromedriver + 734915\n5   chromedriver                        0x0000000101f900e7 chromedriver + 725223\n6   chromedriver                        0x0000000101f8f437 chromedriver + 721975\n7   chromedriver                        0x0000000101f82672 chromedriver + 669298\n8   chromedriver                        0x0000000101fb0cb2 chromedriver + 859314\n9   chromedriver                        0x0000000101f81fe8 chromedriver + 667624\n10  chromedriver                        0x0000000101fb0e6e chromedriver + 859758\n11  chromedriver                        0x0000000101fd00db chromedriver + 987355\n12  chromedriver                        0x0000000101fb0a53 chromedriver + 858707\n13  chromedriver                        0x0000000101f806d5 chromedriver + 661205\n14  chromedriver                        0x0000000101f80f6e chromedriver + 663406\n15  chromedriver                        0x000000010247dcf0 chromedriver + 5893360\n16  chromedriver                        0x00000001024834bc chromedriver + 5915836\n17  chromedriver                        0x000000010245f8b4 chromedriver + 5769396\n18  chromedriver                        0x0000000102483f89 chromedriver + 5918601\n19  chromedriver                        0x0000000102450ec4 chromedriver + 5709508\n20  chromedriver                        0x00000001024a4008 chromedriver + 6049800\n21  chromedriver                        0x00000001024a41c7 chromedriver + 6050247\n22  chromedriver                        0x00000001024b388e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717250030638,
+        "stop" : 1717250038770,
+        "duration" : 8132
+      }
+    }, {
+      "uid" : "407c8318f5c7627c",
+      "status" : "broken",
+      "statusDetails" : "urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=58797): Max retries exceeded with url: /session/51738e2aaece589ff352cfb3e8cc1de0/elements (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10a4f6750>: Failed to establish a new connection: [Errno 61] Connection refused'))",
+      "time" : {
+        "start" : 1717248880970,
+        "stop" : 1717248897265,
+        "duration" : 16295
+      }
+    }, {
+      "uid" : "64b0df6995b667a3",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717248369759,
+        "stop" : 1717248457319,
+        "duration" : 87560
+      }
+    }, {
+      "uid" : "13005c15bcb4bbd3",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <a data-v-6458af5a=\"\" href=\"/iu/profile/payment\" class=\"d-block invisible-border text-decoration-none cursor-pointer py-1 my-1\">...</a> is not clickable at point (250, 16). Other element would receive the click: <div data-v-526e72bb=\"\" class=\"container-fluid px-3 px-lg-1\">...</div>\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x00000001049e46b8 chromedriver + 6149816\n1   chromedriver                        0x00000001049dbcda chromedriver + 6114522\n2   chromedriver                        0x0000000104468d5c chromedriver + 400732\n3   chromedriver                        0x00000001044bc896 chromedriver + 743574\n4   chromedriver                        0x00000001044ba6c3 chromedriver + 734915\n5   chromedriver                        0x00000001044b80e7 chromedriver + 725223\n6   chromedriver                        0x00000001044b7437 chromedriver + 721975\n7   chromedriver                        0x00000001044aa672 chromedriver + 669298\n8   chromedriver                        0x00000001044d8cb2 chromedriver + 859314\n9   chromedriver                        0x00000001044a9fe8 chromedriver + 667624\n10  chromedriver                        0x00000001044d8e6e chromedriver + 859758\n11  chromedriver                        0x00000001044f80db chromedriver + 987355\n12  chromedriver                        0x00000001044d8a53 chromedriver + 858707\n13  chromedriver                        0x00000001044a86d5 chromedriver + 661205\n14  chromedriver                        0x00000001044a8f6e chromedriver + 663406\n15  chromedriver                        0x00000001049a5cf0 chromedriver + 5893360\n16  chromedriver                        0x00000001049ab4bc chromedriver + 5915836\n17  chromedriver                        0x00000001049878b4 chromedriver + 5769396\n18  chromedriver                        0x00000001049abf89 chromedriver + 5918601\n19  chromedriver                        0x0000000104978ec4 chromedriver + 5709508\n20  chromedriver                        0x00000001049cc008 chromedriver + 6049800\n21  chromedriver                        0x00000001049cc1c7 chromedriver + 6050247\n22  chromedriver                        0x00000001049db88e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717246427591,
+        "stop" : 1717246435723,
+        "duration" : 8132
+      }
+    }, {
+      "uid" : "3570e463fc75e4e0",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <a data-v-6458af5a=\"\" href=\"/iu/profile/payment\" class=\"d-block invisible-border text-decoration-none cursor-pointer py-1 my-1\">...</a> is not clickable at point (250, 16). Other element would receive the click: <div data-v-526e72bb=\"\" class=\"container-fluid px-3 px-lg-1\">...</div>\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x0000000104c1d6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000104c14cda chromedriver + 6114522\n2   chromedriver                        0x00000001046a1d5c chromedriver + 400732\n3   chromedriver                        0x00000001046f5896 chromedriver + 743574\n4   chromedriver                        0x00000001046f36c3 chromedriver + 734915\n5   chromedriver                        0x00000001046f10e7 chromedriver + 725223\n6   chromedriver                        0x00000001046f0437 chromedriver + 721975\n7   chromedriver                        0x00000001046e3672 chromedriver + 669298\n8   chromedriver                        0x0000000104711cb2 chromedriver + 859314\n9   chromedriver                        0x00000001046e2fe8 chromedriver + 667624\n10  chromedriver                        0x0000000104711e6e chromedriver + 859758\n11  chromedriver                        0x00000001047310db chromedriver + 987355\n12  chromedriver                        0x0000000104711a53 chromedriver + 858707\n13  chromedriver                        0x00000001046e16d5 chromedriver + 661205\n14  chromedriver                        0x00000001046e1f6e chromedriver + 663406\n15  chromedriver                        0x0000000104bdecf0 chromedriver + 5893360\n16  chromedriver                        0x0000000104be44bc chromedriver + 5915836\n17  chromedriver                        0x0000000104bc08b4 chromedriver + 5769396\n18  chromedriver                        0x0000000104be4f89 chromedriver + 5918601\n19  chromedriver                        0x0000000104bb1ec4 chromedriver + 5709508\n20  chromedriver                        0x0000000104c05008 chromedriver + 6049800\n21  chromedriver                        0x0000000104c051c7 chromedriver + 6050247\n22  chromedriver                        0x0000000104c1488e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717246086773,
+        "stop" : 1717246094912,
+        "duration" : 8139
+      }
+    }, {
+      "uid" : "5d5e09b74ac5509c",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
+      "time" : {
+        "start" : 1717245886933,
+        "stop" : 1717245895244,
+        "duration" : 8311
+      }
+    }, {
+      "uid" : "83c502e5c17c9096",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.WebDriverException: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x000000010d9cd6c8 chromedriver + 6149832\n1   chromedriver                        0x000000010d9c4cea chromedriver + 6114538\n2   chromedriver                        0x000000010d451d5c chromedriver + 400732\n3   chromedriver                        0x000000010d449ab7 chromedriver + 367287\n4   chromedriver                        0x000000010d439364 chromedriver + 299876\n5   chromedriver                        0x000000010d43a92a chromedriver + 305450\n6   chromedriver                        0x000000010d43960a chromedriver + 300554\n7   chromedriver                        0x000000010d438bd9 chromedriver + 297945\n8   chromedriver                        0x000000010d438b7b chromedriver + 297851\n9   chromedriver                        0x000000010d436c23 chromedriver + 289827\n10  chromedriver                        0x000000010d436f3a chromedriver + 290618\n11  chromedriver                        0x000000010d4547b7 chromedriver + 411575\n12  chromedriver                        0x000000010d4e1da5 chromedriver + 990629\n13  chromedriver                        0x000000010d4c1cb2 chromedriver + 859314\n14  chromedriver                        0x000000010d4e10db chromedriver + 987355\n15  chromedriver                        0x000000010d4c1a53 chromedriver + 858707\n16  chromedriver                        0x000000010d4916d5 chromedriver + 661205\n17  chromedriver                        0x000000010d491f6e chromedriver + 663406\n18  chromedriver                        0x000000010d98ed00 chromedriver + 5893376\n19  chromedriver                        0x000000010d9944cc chromedriver + 5915852\n20  chromedriver                        0x000000010d9708c4 chromedriver + 5769412\n21  chromedriver                        0x000000010d994f99 chromedriver + 5918617\n22  chromedriver                        0x000000010d961ed4 chromedriver + 5709524\n23  chromedriver                        0x000000010d9b5018 chromedriver + 6049816\n24  chromedriver                        0x000000010d9b51d7 chromedriver + 6050263\n25  chromedriver                        0x000000010d9c489e chromedriver + 6113438\n26  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n27  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717245356898,
+        "stop" : 1717245356898,
+        "duration" : 0
+      }
+    }, {
+      "uid" : "593da6e9ca63f783",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717232008322,
+        "stop" : 1717232094612,
+        "duration" : 86290
+      }
+    }, {
+      "uid" : "47d28fe963773e49",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717231469861,
+        "stop" : 1717231556494,
+        "duration" : 86633
+      }
+    }, {
+      "uid" : "911a7d27fa9a8ff4",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x00000001069436b8 chromedriver + 6149816\n1   chromedriver                        0x000000010693acda chromedriver + 6114522\n2   chromedriver                        0x00000001063c7d5c chromedriver + 400732\n3   chromedriver                        0x000000010639d294 chromedriver + 225940\n4   chromedriver                        0x00000001064406fd chromedriver + 894717\n5   chromedriver                        0x0000000106456a98 chromedriver + 985752\n6   chromedriver                        0x0000000106437a53 chromedriver + 858707\n7   chromedriver                        0x00000001064076d5 chromedriver + 661205\n8   chromedriver                        0x0000000106407f6e chromedriver + 663406\n9   chromedriver                        0x0000000106904cf0 chromedriver + 5893360\n10  chromedriver                        0x000000010690a4bc chromedriver + 5915836\n11  chromedriver                        0x00000001068e68b4 chromedriver + 5769396\n12  chromedriver                        0x000000010690af89 chromedriver + 5918601\n13  chromedriver                        0x00000001068d7ec4 chromedriver + 5709508\n14  chromedriver                        0x000000010692b008 chromedriver + 6049800\n15  chromedriver                        0x000000010692b1c7 chromedriver + 6050247\n16  chromedriver                        0x000000010693a88e chromedriver + 6113422\n17  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717231289681,
+        "stop" : 1717231291687,
+        "duration" : 2006
+      }
+    }, {
+      "uid" : "75764923f7e46562",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@aria-label='Menu icon']\"}\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x000000010b8756b8 chromedriver + 6149816\n1   chromedriver                        0x000000010b86ccda chromedriver + 6114522\n2   chromedriver                        0x000000010b2f9d5c chromedriver + 400732\n3   chromedriver                        0x000000010b346aa5 chromedriver + 715429\n4   chromedriver                        0x000000010b346bf1 chromedriver + 715761\n5   chromedriver                        0x000000010b38bdd4 chromedriver + 998868\n6   chromedriver                        0x000000010b369cdd chromedriver + 859357\n7   chromedriver                        0x000000010b3890db chromedriver + 987355\n8   chromedriver                        0x000000010b369a53 chromedriver + 858707\n9   chromedriver                        0x000000010b3396d5 chromedriver + 661205\n10  chromedriver                        0x000000010b339f6e chromedriver + 663406\n11  chromedriver                        0x000000010b836cf0 chromedriver + 5893360\n12  chromedriver                        0x000000010b83c4bc chromedriver + 5915836\n13  chromedriver                        0x000000010b8188b4 chromedriver + 5769396\n14  chromedriver                        0x000000010b83cf89 chromedriver + 5918601\n15  chromedriver                        0x000000010b809ec4 chromedriver + 5709508\n16  chromedriver                        0x000000010b85d008 chromedriver + 6049800\n17  chromedriver                        0x000000010b85d1c7 chromedriver + 6050247\n18  chromedriver                        0x000000010b86c88e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717231140814,
+        "stop" : 1717231167819,
+        "duration" : 27005
+      }
+    }, {
+      "uid" : "9b375dfc99106bbb",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@aria-label='Menu icon']\"}\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x000000010e9ff6b8 chromedriver + 6149816\n1   chromedriver                        0x000000010e9f6cda chromedriver + 6114522\n2   chromedriver                        0x000000010e483d5c chromedriver + 400732\n3   chromedriver                        0x000000010e4d0aa5 chromedriver + 715429\n4   chromedriver                        0x000000010e4d0bf1 chromedriver + 715761\n5   chromedriver                        0x000000010e515dd4 chromedriver + 998868\n6   chromedriver                        0x000000010e4f3cdd chromedriver + 859357\n7   chromedriver                        0x000000010e5130db chromedriver + 987355\n8   chromedriver                        0x000000010e4f3a53 chromedriver + 858707\n9   chromedriver                        0x000000010e4c36d5 chromedriver + 661205\n10  chromedriver                        0x000000010e4c3f6e chromedriver + 663406\n11  chromedriver                        0x000000010e9c0cf0 chromedriver + 5893360\n12  chromedriver                        0x000000010e9c64bc chromedriver + 5915836\n13  chromedriver                        0x000000010e9a28b4 chromedriver + 5769396\n14  chromedriver                        0x000000010e9c6f89 chromedriver + 5918601\n15  chromedriver                        0x000000010e993ec4 chromedriver + 5709508\n16  chromedriver                        0x000000010e9e7008 chromedriver + 6049800\n17  chromedriver                        0x000000010e9e71c7 chromedriver + 6050247\n18  chromedriver                        0x000000010e9f688e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717228952267,
+        "stop" : 1717228979294,
+        "duration" : 27027
+      }
+    }, {
+      "uid" : "a38343fadca24157",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@aria-label='Menu icon']\"}\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x0000000100b516b8 chromedriver + 6149816\n1   chromedriver                        0x0000000100b48cda chromedriver + 6114522\n2   chromedriver                        0x00000001005d5d5c chromedriver + 400732\n3   chromedriver                        0x0000000100622aa5 chromedriver + 715429\n4   chromedriver                        0x0000000100622bf1 chromedriver + 715761\n5   chromedriver                        0x0000000100667dd4 chromedriver + 998868\n6   chromedriver                        0x0000000100645cdd chromedriver + 859357\n7   chromedriver                        0x00000001006650db chromedriver + 987355\n8   chromedriver                        0x0000000100645a53 chromedriver + 858707\n9   chromedriver                        0x00000001006156d5 chromedriver + 661205\n10  chromedriver                        0x0000000100615f6e chromedriver + 663406\n11  chromedriver                        0x0000000100b12cf0 chromedriver + 5893360\n12  chromedriver                        0x0000000100b184bc chromedriver + 5915836\n13  chromedriver                        0x0000000100af48b4 chromedriver + 5769396\n14  chromedriver                        0x0000000100b18f89 chromedriver + 5918601\n15  chromedriver                        0x0000000100ae5ec4 chromedriver + 5709508\n16  chromedriver                        0x0000000100b39008 chromedriver + 6049800\n17  chromedriver                        0x0000000100b391c7 chromedriver + 6050247\n18  chromedriver                        0x0000000100b4888e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717228707844,
+        "stop" : 1717228734854,
+        "duration" : 27010
+      }
+    }, {
+      "uid" : "f2128b721bc90b7",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@aria-label='Menu icon']\"}\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x00000001093066b8 chromedriver + 6149816\n1   chromedriver                        0x00000001092fdcda chromedriver + 6114522\n2   chromedriver                        0x0000000108d8ad5c chromedriver + 400732\n3   chromedriver                        0x0000000108dd7aa5 chromedriver + 715429\n4   chromedriver                        0x0000000108dd7bf1 chromedriver + 715761\n5   chromedriver                        0x0000000108e1cdd4 chromedriver + 998868\n6   chromedriver                        0x0000000108dfacdd chromedriver + 859357\n7   chromedriver                        0x0000000108e1a0db chromedriver + 987355\n8   chromedriver                        0x0000000108dfaa53 chromedriver + 858707\n9   chromedriver                        0x0000000108dca6d5 chromedriver + 661205\n10  chromedriver                        0x0000000108dcaf6e chromedriver + 663406\n11  chromedriver                        0x00000001092c7cf0 chromedriver + 5893360\n12  chromedriver                        0x00000001092cd4bc chromedriver + 5915836\n13  chromedriver                        0x00000001092a98b4 chromedriver + 5769396\n14  chromedriver                        0x00000001092cdf89 chromedriver + 5918601\n15  chromedriver                        0x000000010929aec4 chromedriver + 5709508\n16  chromedriver                        0x00000001092ee008 chromedriver + 6049800\n17  chromedriver                        0x00000001092ee1c7 chromedriver + 6050247\n18  chromedriver                        0x00000001092fd88e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717228401357,
+        "stop" : 1717228428369,
+        "duration" : 27012
+      }
+    }, {
+      "uid" : "319b419a63cd81cb",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@aria-label='Menu icon']\"}\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x000000010f2aa6b8 chromedriver + 6149816\n1   chromedriver                        0x000000010f2a1cda chromedriver + 6114522\n2   chromedriver                        0x000000010ed2ed5c chromedriver + 400732\n3   chromedriver                        0x000000010ed7baa5 chromedriver + 715429\n4   chromedriver                        0x000000010ed7bbf1 chromedriver + 715761\n5   chromedriver                        0x000000010edc0dd4 chromedriver + 998868\n6   chromedriver                        0x000000010ed9ecdd chromedriver + 859357\n7   chromedriver                        0x000000010edbe0db chromedriver + 987355\n8   chromedriver                        0x000000010ed9ea53 chromedriver + 858707\n9   chromedriver                        0x000000010ed6e6d5 chromedriver + 661205\n10  chromedriver                        0x000000010ed6ef6e chromedriver + 663406\n11  chromedriver                        0x000000010f26bcf0 chromedriver + 5893360\n12  chromedriver                        0x000000010f2714bc chromedriver + 5915836\n13  chromedriver                        0x000000010f24d8b4 chromedriver + 5769396\n14  chromedriver                        0x000000010f271f89 chromedriver + 5918601\n15  chromedriver                        0x000000010f23eec4 chromedriver + 5709508\n16  chromedriver                        0x000000010f292008 chromedriver + 6049800\n17  chromedriver                        0x000000010f2921c7 chromedriver + 6050247\n18  chromedriver                        0x000000010f2a188e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717227884641,
+        "stop" : 1717227911652,
+        "duration" : 27011
+      }
+    }, {
+      "uid" : "81addd11adefcdb3",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@aria-label='Menu icon']\"}\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x000000010241d6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000102414cda chromedriver + 6114522\n2   chromedriver                        0x0000000101ea1d5c chromedriver + 400732\n3   chromedriver                        0x0000000101eeeaa5 chromedriver + 715429\n4   chromedriver                        0x0000000101eeebf1 chromedriver + 715761\n5   chromedriver                        0x0000000101f33dd4 chromedriver + 998868\n6   chromedriver                        0x0000000101f11cdd chromedriver + 859357\n7   chromedriver                        0x0000000101f310db chromedriver + 987355\n8   chromedriver                        0x0000000101f11a53 chromedriver + 858707\n9   chromedriver                        0x0000000101ee16d5 chromedriver + 661205\n10  chromedriver                        0x0000000101ee1f6e chromedriver + 663406\n11  chromedriver                        0x00000001023decf0 chromedriver + 5893360\n12  chromedriver                        0x00000001023e44bc chromedriver + 5915836\n13  chromedriver                        0x00000001023c08b4 chromedriver + 5769396\n14  chromedriver                        0x00000001023e4f89 chromedriver + 5918601\n15  chromedriver                        0x00000001023b1ec4 chromedriver + 5709508\n16  chromedriver                        0x0000000102405008 chromedriver + 6049800\n17  chromedriver                        0x00000001024051c7 chromedriver + 6050247\n18  chromedriver                        0x000000010241488e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717227409409,
+        "stop" : 1717227436452,
+        "duration" : 27043
+      }
+    }, {
+      "uid" : "17a7411ca5326e29",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@aria-label='Menu icon']\"}\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x000000010f3bb6b8 chromedriver + 6149816\n1   chromedriver                        0x000000010f3b2cda chromedriver + 6114522\n2   chromedriver                        0x000000010ee3fd5c chromedriver + 400732\n3   chromedriver                        0x000000010ee8caa5 chromedriver + 715429\n4   chromedriver                        0x000000010ee8cbf1 chromedriver + 715761\n5   chromedriver                        0x000000010eed1dd4 chromedriver + 998868\n6   chromedriver                        0x000000010eeafcdd chromedriver + 859357\n7   chromedriver                        0x000000010eecf0db chromedriver + 987355\n8   chromedriver                        0x000000010eeafa53 chromedriver + 858707\n9   chromedriver                        0x000000010ee7f6d5 chromedriver + 661205\n10  chromedriver                        0x000000010ee7ff6e chromedriver + 663406\n11  chromedriver                        0x000000010f37ccf0 chromedriver + 5893360\n12  chromedriver                        0x000000010f3824bc chromedriver + 5915836\n13  chromedriver                        0x000000010f35e8b4 chromedriver + 5769396\n14  chromedriver                        0x000000010f382f89 chromedriver + 5918601\n15  chromedriver                        0x000000010f34fec4 chromedriver + 5709508\n16  chromedriver                        0x000000010f3a3008 chromedriver + 6049800\n17  chromedriver                        0x000000010f3a31c7 chromedriver + 6050247\n18  chromedriver                        0x000000010f3b288e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717226933289,
+        "stop" : 1717226960339,
+        "duration" : 27050
+      }
+    }, {
+      "uid" : "92874fc0c8a9f1a4",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@aria-label='Menu icon']\"}\n  (Session info: chrome=125.0.6422.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x000000010580c6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000105803cda chromedriver + 6114522\n2   chromedriver                        0x0000000105290d5c chromedriver + 400732\n3   chromedriver                        0x00000001052ddaa5 chromedriver + 715429\n4   chromedriver                        0x00000001052ddbf1 chromedriver + 715761\n5   chromedriver                        0x0000000105322dd4 chromedriver + 998868\n6   chromedriver                        0x0000000105300cdd chromedriver + 859357\n7   chromedriver                        0x00000001053200db chromedriver + 987355\n8   chromedriver                        0x0000000105300a53 chromedriver + 858707\n9   chromedriver                        0x00000001052d06d5 chromedriver + 661205\n10  chromedriver                        0x00000001052d0f6e chromedriver + 663406\n11  chromedriver                        0x00000001057cdcf0 chromedriver + 5893360\n12  chromedriver                        0x00000001057d34bc chromedriver + 5915836\n13  chromedriver                        0x00000001057af8b4 chromedriver + 5769396\n14  chromedriver                        0x00000001057d3f89 chromedriver + 5918601\n15  chromedriver                        0x00000001057a0ec4 chromedriver + 5709508\n16  chromedriver                        0x00000001057f4008 chromedriver + 6049800\n17  chromedriver                        0x00000001057f41c7 chromedriver + 6050247\n18  chromedriver                        0x000000010580388e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717225651519,
+        "stop" : 1717225678569,
+        "duration" : 27050
+      }
+    }, {
+      "uid" : "8b0482b625c137ce",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=125.0.6422.112)\nStacktrace:\n0   chromedriver                        0x000000010c32c6b8 chromedriver + 6149816\n1   chromedriver                        0x000000010c323cda chromedriver + 6114522\n2   chromedriver                        0x000000010bdb0d5c chromedriver + 400732\n3   chromedriver                        0x000000010bd86294 chromedriver + 225940\n4   chromedriver                        0x000000010be296fd chromedriver + 894717\n5   chromedriver                        0x000000010be3fa98 chromedriver + 985752\n6   chromedriver                        0x000000010be20a53 chromedriver + 858707\n7   chromedriver                        0x000000010bdf06d5 chromedriver + 661205\n8   chromedriver                        0x000000010bdf0f6e chromedriver + 663406\n9   chromedriver                        0x000000010c2edcf0 chromedriver + 5893360\n10  chromedriver                        0x000000010c2f34bc chromedriver + 5915836\n11  chromedriver                        0x000000010c2cf8b4 chromedriver + 5769396\n12  chromedriver                        0x000000010c2f3f89 chromedriver + 5918601\n13  chromedriver                        0x000000010c2c0ec4 chromedriver + 5709508\n14  chromedriver                        0x000000010c314008 chromedriver + 6049800\n15  chromedriver                        0x000000010c3141c7 chromedriver + 6050247\n16  chromedriver                        0x000000010c32388e chromedriver + 6113422\n17  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717225380057,
+        "stop" : 1717225382063,
+        "duration" : 2006
+      }
+    }, {
+      "uid" : "33b24a31e93c6436",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=125.0.6422.112)\nStacktrace:\n0   chromedriver                        0x0000000105a666b8 chromedriver + 6149816\n1   chromedriver                        0x0000000105a5dcda chromedriver + 6114522\n2   chromedriver                        0x00000001054ead5c chromedriver + 400732\n3   chromedriver                        0x00000001054c0294 chromedriver + 225940\n4   chromedriver                        0x00000001055636fd chromedriver + 894717\n5   chromedriver                        0x0000000105579a98 chromedriver + 985752\n6   chromedriver                        0x000000010555aa53 chromedriver + 858707\n7   chromedriver                        0x000000010552a6d5 chromedriver + 661205\n8   chromedriver                        0x000000010552af6e chromedriver + 663406\n9   chromedriver                        0x0000000105a27cf0 chromedriver + 5893360\n10  chromedriver                        0x0000000105a2d4bc chromedriver + 5915836\n11  chromedriver                        0x0000000105a098b4 chromedriver + 5769396\n12  chromedriver                        0x0000000105a2df89 chromedriver + 5918601\n13  chromedriver                        0x00000001059faec4 chromedriver + 5709508\n14  chromedriver                        0x0000000105a4e008 chromedriver + 6049800\n15  chromedriver                        0x0000000105a4e1c7 chromedriver + 6050247\n16  chromedriver                        0x0000000105a5d88e chromedriver + 6113422\n17  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717225264501,
+        "stop" : 1717225266503,
+        "duration" : 2002
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "e08c4efd2bff10ca.json",
+  "parameterValues" : [ ]
+}

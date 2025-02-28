@@ -1,0 +1,651 @@
+[ {
+  "uid" : "fbc16f2105fd027a",
+  "name" : "test_events[get_mylogindata0]",
+  "time" : {
+    "start" : 1716919449033,
+    "stop" : 1716919690162,
+    "duration" : 241129
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "e25e2cc23030d474",
+  "name" : "test_books[get_mylogindata0]",
+  "time" : {
+    "start" : 1716920983057,
+    "stop" : 1716921115282,
+    "duration" : 132225
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "a600e8d24eb34a8c",
+  "name" : "test_my_profile",
+  "time" : {
+    "start" : 1717250530469,
+    "stop" : 1717250545832,
+    "duration" : 15363
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "1af191f2b141d0a3",
+  "name" : "test_my_purchases",
+  "time" : {
+    "start" : 1717228784976,
+    "stop" : 1717228787367,
+    "duration" : 2391
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "508bd9af8eeb5781",
+  "name" : "test_support[get_mylogindata0]",
+  "time" : {
+    "start" : 1717224735302,
+    "stop" : 1717224960440,
+    "duration" : 225138
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "e9ecfba155b37aab",
+  "name" : "test_my_events",
+  "time" : {
+    "start" : 1717231291955,
+    "stop" : 1717231293347,
+    "duration" : 1392
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "b126d12a7b36e4bc",
+  "name" : "test_my_cards",
+  "time" : {
+    "start" : 1717227708536,
+    "stop" : 1717227714363,
+    "duration" : 5827
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "e08c4efd2bff10ca",
+  "name" : "test_my_cards",
+  "time" : {
+    "start" : 1717255918497,
+    "stop" : 1717256005156,
+    "duration" : 86659
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "7fe8770da5de0315",
+  "name" : "test_my_cards",
+  "time" : {
+    "start" : 1717228251359,
+    "stop" : 1717228254277,
+    "duration" : 2918
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "96feeb9e918b33d1",
+  "name" : "test_support[get_mylogindata0]",
+  "time" : {
+    "start" : 1717224517178,
+    "stop" : 1717224517178,
+    "duration" : 0
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "38390c3709b483aa",
+  "name" : "test_my_support",
+  "time" : {
+    "start" : 1717256632796,
+    "stop" : 1717256766291,
+    "duration" : 133495
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "f229d3c7ab1c7106",
+  "name" : "test_my_login",
+  "time" : {
+    "start" : 1717255861821,
+    "stop" : 1717255900846,
+    "duration" : 39025
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3fdf8d2af943cd4f",
+  "name" : "test_my_cards",
+  "time" : {
+    "start" : 1717226175213,
+    "stop" : 1717226181507,
+    "duration" : 6294
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "9eded5cfe05997ef",
+  "name" : "test_my_identity_verification",
+  "time" : {
+    "start" : 1717256005158,
+    "stop" : 1717256052052,
+    "duration" : 46894
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "fad578e717b88bf5",
+  "name" : "test_my_events",
+  "time" : {
+    "start" : 1717250847782,
+    "stop" : 1717250849610,
+    "duration" : 1828
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "4f5b69febd6bf969",
+  "name" : "test_signup_authentication",
+  "time" : {
+    "start" : 1717228526631,
+    "stop" : 1717228555833,
+    "duration" : 29202
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "8eef92069578e9f4",
+  "name" : "test_signup_authentication",
+  "time" : {
+    "start" : 1717255585220,
+    "stop" : 1717255627057,
+    "duration" : 41837
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3b430d4ecfce821e",
+  "name" : "test_my_purchases",
+  "time" : {
+    "start" : 1717256059203,
+    "stop" : 1717256066338,
+    "duration" : 7135
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "8da879c58bdbca45",
+  "name" : "test_signup_process",
+  "time" : {
+    "start" : 1717255641612,
+    "stop" : 1717255697751,
+    "duration" : 56139
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "7cea564e3bf32448",
+  "name" : "test_change_password",
+  "time" : {
+    "start" : 1717231243037,
+    "stop" : 1717231245632,
+    "duration" : 2595
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "45ce8ed445b5abd3",
+  "name" : "test_my_login",
+  "time" : {
+    "start" : 1717245774804,
+    "stop" : 1717245777130,
+    "duration" : 2326
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ce2292c82897c41",
+  "name" : "test_user_profile[get_mylogindata0]",
+  "time" : {
+    "start" : 1716402115620,
+    "stop" : 1716402211589,
+    "duration" : 95969
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "413a584000f6c55a",
+  "name" : "test_my_identity_verification",
+  "time" : {
+    "start" : 1717248457321,
+    "stop" : 1717248478419,
+    "duration" : 21098
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "88c2bdd7002a62f6",
+  "name" : "test_my_certificates",
+  "time" : {
+    "start" : 1717256052054,
+    "stop" : 1717256059200,
+    "duration" : 7146
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "8625221842e19659",
+  "name" : "test_courses[get_mylogindata0]",
+  "time" : {
+    "start" : 1717253353446,
+    "stop" : 1717253643767,
+    "duration" : 290321
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "dc2f0a947438da25",
+  "name" : "test_my_login",
+  "time" : {
+    "start" : 1717249555078,
+    "stop" : 1717249555158,
+    "duration" : 80
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "a669c48039e668c",
+  "name" : "test_my_identity_verification",
+  "time" : {
+    "start" : 1717228428401,
+    "stop" : 1717228453153,
+    "duration" : 24752
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "8fc8ba20a9068f83",
+  "name" : "test_change_password",
+  "time" : {
+    "start" : 1717256066341,
+    "stop" : 1717256335013,
+    "duration" : 268672
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "4fc6db5e1df6cf25",
+  "name" : "test_my_courses",
+  "time" : {
+    "start" : 1717256335015,
+    "stop" : 1717256534672,
+    "duration" : 199657
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ecf5564373eacbb4",
+  "name" : "test_change_password",
+  "time" : {
+    "start" : 1717246153555,
+    "stop" : 1717246208788,
+    "duration" : 55233
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ff496c4736669005",
+  "name" : "test_change_password",
+  "time" : {
+    "start" : 1717227035522,
+    "stop" : 1717227180786,
+    "duration" : 145264
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "6c8096cd17c310e",
+  "name" : "test_my_events",
+  "time" : {
+    "start" : 1717256572276,
+    "stop" : 1717256632793,
+    "duration" : 60517
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "1076abe3d1282a67",
+  "name" : "test_my_profile",
+  "time" : {
+    "start" : 1717255332373,
+    "stop" : 1717255355547,
+    "duration" : 23174
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "c8881aafc8404464",
+  "name" : "test_my_cards",
+  "time" : {
+    "start" : 1717227282784,
+    "stop" : 1717227286259,
+    "duration" : 3475
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "337e03419e606a4f",
+  "name" : "test_signup_process",
+  "time" : {
+    "start" : 1717255732338,
+    "stop" : 1717255796123,
+    "duration" : 63785
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "944e497772e0fb0e",
+  "name" : "test_courses[get_mylogindata0]",
+  "time" : {
+    "start" : 1717252138492,
+    "stop" : 1717252320115,
+    "duration" : 181623
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "83e558d07a70016a",
+  "name" : "test_my_cards",
+  "time" : {
+    "start" : 1717246732543,
+    "stop" : 1717246738455,
+    "duration" : 5912
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "7ba2db5cbd86e768",
+  "name" : "test_user_profile[get_mylogindata0]",
+  "time" : {
+    "start" : 1716401600332,
+    "stop" : 1716401600332,
+    "duration" : 0
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "63dfef3e98ca178c",
+  "name" : "test_cards[get_mylogindata0]",
+  "time" : {
+    "start" : 1716915137938,
+    "stop" : 1716915535640,
+    "duration" : 397702
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "af52e05985edabaa",
+  "name" : "test_user_profile[get_mylogindata0]",
+  "time" : {
+    "start" : 1716402224507,
+    "stop" : 1716402375523,
+    "duration" : 151016
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3f4d4b6ef34e3465",
+  "name" : "test_purchases[get_mylogindata0]",
+  "time" : {
+    "start" : 1716991115378,
+    "stop" : 1716991214170,
+    "duration" : 98792
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "56e5e137ce984c9",
+  "name" : "test_my_cards",
+  "time" : {
+    "start" : 1717248673901,
+    "stop" : 1717248677480,
+    "duration" : 3579
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "9e8590c0d58e4941",
+  "name" : "test_change_password[get_mylogindata0]",
+  "time" : {
+    "start" : 1716918161889,
+    "stop" : 1716918161889,
+    "duration" : 0
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "4685f04737b213e6",
+  "name" : "test_my_cards",
+  "time" : {
+    "start" : 1717249483163,
+    "stop" : 1717249495488,
+    "duration" : 12325
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "4aa2fc2cbc92f614",
+  "name" : "test_my_cards",
+  "time" : {
+    "start" : 1717245606547,
+    "stop" : 1717245675597,
+    "duration" : 69050
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "6aff106cbfbf5b34",
+  "name" : "test_my_profile",
+  "time" : {
+    "start" : 1717250691519,
+    "stop" : 1717250697579,
+    "duration" : 6060
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "17fecc516215f592",
+  "name" : "test_my_profile",
+  "time" : {
+    "start" : 1717249813052,
+    "stop" : 1717249828635,
+    "duration" : 15583
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ecc47839c62b4dcd",
+  "name" : "test_change_password",
+  "time" : {
+    "start" : 1717227511625,
+    "stop" : 1717227578011,
+    "duration" : 66386
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "7ab06b8006d1288f",
+  "name" : "test_my_books",
+  "time" : {
+    "start" : 1717246597986,
+    "stop" : 1717246597988,
+    "duration" : 2
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "9c6e722e0c949731",
+  "name" : "test_my_profile",
+  "time" : {
+    "start" : 1717255900849,
+    "stop" : 1717255918495,
+    "duration" : 17646
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "4deef8109760e844",
+  "name" : "test_change_password",
+  "time" : {
+    "start" : 1717227986860,
+    "stop" : 1717228137178,
+    "duration" : 150318
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "236f196225745236",
+  "name" : "test_my_books",
+  "time" : {
+    "start" : 1717250176031,
+    "stop" : 1717250176034,
+    "duration" : 3
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "f626b262dc036729",
+  "name" : "test_certificates[get_mylogindata0]",
+  "time" : {
+    "start" : 1716557749156,
+    "stop" : 1716557845111,
+    "duration" : 95955
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "5c4ed261904d730c",
+  "name" : "test_my_cards",
+  "time" : {
+    "start" : 1717226790863,
+    "stop" : 1717226792763,
+    "duration" : 1900
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "911570342f12f54c",
+  "name" : "test_my_events",
+  "time" : {
+    "start" : 1717245895465,
+    "stop" : 1717245897475,
+    "duration" : 2010
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "7349f3935851f353",
+  "name" : "test_signup_authentication",
+  "time" : {
+    "start" : 1717225479418,
+    "stop" : 1717225485228,
+    "duration" : 5810
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "65dc73100113cb0e",
+  "name" : "test_change_password[get_mylogindata0]",
+  "time" : {
+    "start" : 1716915864146,
+    "stop" : 1716916224787,
+    "duration" : 360641
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3940fb8356e51804",
+  "name" : "test_my_books",
+  "time" : {
+    "start" : 1717256534674,
+    "stop" : 1717256572274,
+    "duration" : 37600
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "69ecc36ddb348dfa",
+  "name" : "test_my_login",
+  "time" : {
+    "start" : 1717226037881,
+    "stop" : 1717226038000,
+    "duration" : 119
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "7a6c3f3258f088c8",
+  "name" : "test_my_profile",
+  "time" : {
+    "start" : 1717249697698,
+    "stop" : 1717249702209,
+    "duration" : 4511
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "1e8a4ab89f27f0b4",
+  "name" : "test_signup_authentication",
+  "time" : {
+    "start" : 1717255796126,
+    "stop" : 1717255861819,
+    "duration" : 65693
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "57c04855ac2d3cc5",
+  "name" : "test_my_cards",
+  "time" : {
+    "start" : 1717249291560,
+    "stop" : 1717249291870,
+    "duration" : 310
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "9796de6a54def9d6",
+  "name" : "test_my_support",
+  "time" : {
+    "start" : 1717225982405,
+    "stop" : 1717225982431,
+    "duration" : 26
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "fba25ed8cc3084c0",
+  "name" : "test_my_support",
+  "time" : {
+    "start" : 1717250968543,
+    "stop" : 1717250969130,
+    "duration" : 587
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "e8ead56dfbe1e083",
+  "name" : "test_verification[get_mylogindata0]",
+  "time" : {
+    "start" : 1716920013743,
+    "stop" : 1716920171650,
+    "duration" : 157907
+  },
+  "status" : "broken",
+  "severity" : "normal"
+} ]

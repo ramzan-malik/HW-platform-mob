@@ -1,0 +1,124 @@
+{
+  "uid" : "8625221842e19659",
+  "name" : "test_courses[get_mylogindata0]",
+  "fullName" : "testcases.testcases_IU_side.test_courses.TestCourses#test_courses",
+  "historyId" : "767301c5c4e169a6071885806d853bc0",
+  "time" : {
+    "start" : 1717253353446,
+    "stop" : 1717253643767,
+    "duration" : 290321
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1717253341067,
+      "stop" : 1717253353444,
+      "duration" : 12377
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  }, {
+    "name" : "get_mylogindata",
+    "time" : {
+      "start" : 1717253353444,
+      "stop" : 1717253353444,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "a85bc36b15ee966c",
+      "name" : "log",
+      "source" : "a85bc36b15ee966c.txt",
+      "type" : "text/plain",
+      "size" : 56
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_courses"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCourses"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "7777-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.test_courses"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "get_mylogindata",
+    "value" : "('qa_automation90', 'Admin@12345')"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "c0867213517965d6",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717252723569,
+        "stop" : 1717253065198,
+        "duration" : 341629
+      }
+    }, {
+      "uid" : "c7dd6ff10b75f3ef",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717252513668,
+        "stop" : 1717252673060,
+        "duration" : 159392
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "8625221842e19659.json",
+  "parameterValues" : [ "('qa_automation90', 'Admin@12345')" ]
+}

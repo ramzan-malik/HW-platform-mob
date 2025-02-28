@@ -1,0 +1,151 @@
+{
+  "uid" : "fbc16f2105fd027a",
+  "name" : "test_events[get_mylogindata0]",
+  "fullName" : "testcases.testcases_IU_side.test_events.TestEvents#test_events",
+  "historyId" : "09fa56d4da29fc76a80869b040a4a372",
+  "time" : {
+    "start" : 1716919449033,
+    "stop" : 1716919690162,
+    "duration" : 241129
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1716919438473,
+      "stop" : 1716919449031,
+      "duration" : 10558
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  }, {
+    "name" : "get_mylogindata",
+    "time" : {
+      "start" : 1716919449031,
+      "stop" : 1716919449031,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "4a8be3dc33537fa9",
+      "name" : "log",
+      "source" : "4a8be3dc33537fa9.txt",
+      "type" : "text/plain",
+      "size" : 56
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_events"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestEvents"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "5607-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.test_events"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "get_mylogindata",
+    "value" : "('qa_automation83', 'Admin@12345')"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "4e980fe27d32d547",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716918996488,
+        "stop" : 1716919184297,
+        "duration" : 187809
+      }
+    }, {
+      "uid" : "1ff24e798e5f4900",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: element click intercepted: Element <input data-v-5e48d070=\"\" placeholder=\" \" type=\"text\"> is not clickable at point (250, 298). Other element would receive the click: <div data-v-1bf70935=\"\" class=\"col-6 text-center\">...</div>\n  (Session info: chrome=125.0.6422.112)\nStacktrace:\n0   chromedriver                        0x0000000109b146c8 chromedriver + 6149832\n1   chromedriver                        0x0000000109b0bcea chromedriver + 6114538\n2   chromedriver                        0x0000000109598d5c chromedriver + 400732\n3   chromedriver                        0x00000001095ec896 chromedriver + 743574\n4   chromedriver                        0x00000001095ea6c3 chromedriver + 734915\n5   chromedriver                        0x00000001095e80e7 chromedriver + 725223\n6   chromedriver                        0x00000001095e7437 chromedriver + 721975\n7   chromedriver                        0x00000001095da672 chromedriver + 669298\n8   chromedriver                        0x0000000109608cb2 chromedriver + 859314\n9   chromedriver                        0x00000001095d9fe8 chromedriver + 667624\n10  chromedriver                        0x0000000109608e6e chromedriver + 859758\n11  chromedriver                        0x00000001096280db chromedriver + 987355\n12  chromedriver                        0x0000000109608a53 chromedriver + 858707\n13  chromedriver                        0x00000001095d86d5 chromedriver + 661205\n14  chromedriver                        0x00000001095d8f6e chromedriver + 663406\n15  chromedriver                        0x0000000109ad5d00 chromedriver + 5893376\n16  chromedriver                        0x0000000109adb4cc chromedriver + 5915852\n17  chromedriver                        0x0000000109ab78c4 chromedriver + 5769412\n18  chromedriver                        0x0000000109adbf99 chromedriver + 5918617\n19  chromedriver                        0x0000000109aa8ed4 chromedriver + 5709524\n20  chromedriver                        0x0000000109afc018 chromedriver + 6049816\n21  chromedriver                        0x0000000109afc1d7 chromedriver + 6050263\n22  chromedriver                        0x0000000109b0b89e chromedriver + 6113438\n23  libsystem_pthread.dylib             0x00007ff80f6ff18b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff80f6faae3 thread_start + 15",
+      "time" : {
+        "start" : 1716918960045,
+        "stop" : 1716918966375,
+        "duration" : 6330
+      }
+    }, {
+      "uid" : "7593433835d1e55e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716918783411,
+        "stop" : 1716918891811,
+        "duration" : 108400
+      }
+    }, {
+      "uid" : "fdfc0ce22377275e",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: element click intercepted: Element <input data-v-5e48d070=\"\" placeholder=\" \" type=\"text\"> is not clickable at point (250, 298). Other element would receive the click: <div data-v-1bf70935=\"\" class=\"col-6 text-center\">...</div>\n  (Session info: chrome=125.0.6422.112)\nStacktrace:\n0   chromedriver                        0x00000001084566c8 chromedriver + 6149832\n1   chromedriver                        0x000000010844dcea chromedriver + 6114538\n2   chromedriver                        0x0000000107edad5c chromedriver + 400732\n3   chromedriver                        0x0000000107f2e896 chromedriver + 743574\n4   chromedriver                        0x0000000107f2c6c3 chromedriver + 734915\n5   chromedriver                        0x0000000107f2a0e7 chromedriver + 725223\n6   chromedriver                        0x0000000107f29437 chromedriver + 721975\n7   chromedriver                        0x0000000107f1c672 chromedriver + 669298\n8   chromedriver                        0x0000000107f4acb2 chromedriver + 859314\n9   chromedriver                        0x0000000107f1bfe8 chromedriver + 667624\n10  chromedriver                        0x0000000107f4ae6e chromedriver + 859758\n11  chromedriver                        0x0000000107f6a0db chromedriver + 987355\n12  chromedriver                        0x0000000107f4aa53 chromedriver + 858707\n13  chromedriver                        0x0000000107f1a6d5 chromedriver + 661205\n14  chromedriver                        0x0000000107f1af6e chromedriver + 663406\n15  chromedriver                        0x0000000108417d00 chromedriver + 5893376\n16  chromedriver                        0x000000010841d4cc chromedriver + 5915852\n17  chromedriver                        0x00000001083f98c4 chromedriver + 5769412\n18  chromedriver                        0x000000010841df99 chromedriver + 5918617\n19  chromedriver                        0x00000001083eaed4 chromedriver + 5709524\n20  chromedriver                        0x000000010843e018 chromedriver + 6049816\n21  chromedriver                        0x000000010843e1d7 chromedriver + 6050263\n22  chromedriver                        0x000000010844d89e chromedriver + 6113438\n23  libsystem_pthread.dylib             0x00007ff80f6ff18b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff80f6faae3 thread_start + 15",
+      "time" : {
+        "start" : 1716918701499,
+        "stop" : 1716918704587,
+        "duration" : 3088
+      }
+    }, {
+      "uid" : "5b320de2edb63cf7",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: element click intercepted: Element <input data-v-5e48d070=\"\" placeholder=\" \" type=\"text\"> is not clickable at point (250, 298). Other element would receive the click: <div data-v-1bf70935=\"\" class=\"col-6 text-center\">...</div>\n  (Session info: chrome=125.0.6422.112)\nStacktrace:\n0   chromedriver                        0x000000010d77a6c8 chromedriver + 6149832\n1   chromedriver                        0x000000010d771cea chromedriver + 6114538\n2   chromedriver                        0x000000010d1fed5c chromedriver + 400732\n3   chromedriver                        0x000000010d252896 chromedriver + 743574\n4   chromedriver                        0x000000010d2506c3 chromedriver + 734915\n5   chromedriver                        0x000000010d24e0e7 chromedriver + 725223\n6   chromedriver                        0x000000010d24d437 chromedriver + 721975\n7   chromedriver                        0x000000010d240672 chromedriver + 669298\n8   chromedriver                        0x000000010d26ecb2 chromedriver + 859314\n9   chromedriver                        0x000000010d23ffe8 chromedriver + 667624\n10  chromedriver                        0x000000010d26ee6e chromedriver + 859758\n11  chromedriver                        0x000000010d28e0db chromedriver + 987355\n12  chromedriver                        0x000000010d26ea53 chromedriver + 858707\n13  chromedriver                        0x000000010d23e6d5 chromedriver + 661205\n14  chromedriver                        0x000000010d23ef6e chromedriver + 663406\n15  chromedriver                        0x000000010d73bd00 chromedriver + 5893376\n16  chromedriver                        0x000000010d7414cc chromedriver + 5915852\n17  chromedriver                        0x000000010d71d8c4 chromedriver + 5769412\n18  chromedriver                        0x000000010d741f99 chromedriver + 5918617\n19  chromedriver                        0x000000010d70eed4 chromedriver + 5709524\n20  chromedriver                        0x000000010d762018 chromedriver + 6049816\n21  chromedriver                        0x000000010d7621d7 chromedriver + 6050263\n22  chromedriver                        0x000000010d77189e chromedriver + 6113438\n23  libsystem_pthread.dylib             0x00007ff80f6ff18b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff80f6faae3 thread_start + 15",
+      "time" : {
+        "start" : 1716918623805,
+        "stop" : 1716918627094,
+        "duration" : 3289
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "fbc16f2105fd027a.json",
+  "parameterValues" : [ "('qa_automation83', 'Admin@12345')" ]
+}

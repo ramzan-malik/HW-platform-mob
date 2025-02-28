@@ -1,0 +1,406 @@
+{
+  "uid" : "f229d3c7ab1c7106",
+  "name" : "test_my_login",
+  "fullName" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp#test_my_login",
+  "historyId" : "2a7cf3ffe1e2fcb00bd893e0af0bb2b4",
+  "time" : {
+    "start" : 1717255861821,
+    "stop" : 1717255900846,
+    "duration" : 39025
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1717255723281,
+      "stop" : 1717255732336,
+      "duration" : 9055
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_regression_complete_flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRegressionSignUp"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "8353-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "e8e6123dcb5f999b",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717255325214,
+        "stop" : 1717255332322,
+        "duration" : 7108
+      }
+    }, {
+      "uid" : "365d9b71d815e788",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717251210434,
+        "stop" : 1717251247960,
+        "duration" : 37526
+      }
+    }, {
+      "uid" : "f67b519c6d26b0ed",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717250955610,
+        "stop" : 1717250962701,
+        "duration" : 7091
+      }
+    }, {
+      "uid" : "40ade2b9a837fd1e",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717250828284,
+        "stop" : 1717250835332,
+        "duration" : 7048
+      }
+    }, {
+      "uid" : "41e0a82097cdf8a9",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717250684421,
+        "stop" : 1717250691480,
+        "duration" : 7059
+      }
+    }, {
+      "uid" : "271d0c398e58494d",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717250523386,
+        "stop" : 1717250530441,
+        "duration" : 7055
+      }
+    }, {
+      "uid" : "fdbdbcbb4a06979b",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717249985060,
+        "stop" : 1717250023516,
+        "duration" : 38456
+      }
+    }, {
+      "uid" : "4c00a875a753a245",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717249805970,
+        "stop" : 1717249813019,
+        "duration" : 7049
+      }
+    }, {
+      "uid" : "9178f638e933f66",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717249690609,
+        "stop" : 1717249697667,
+        "duration" : 7058
+      }
+    }, {
+      "uid" : "7fba180789e2d803",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717249444395,
+        "stop" : 1717249483120,
+        "duration" : 38725
+      }
+    }, {
+      "uid" : "cd29eea3d7a58ab",
+      "status" : "broken",
+      "statusDetails" : "urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=60819): Max retries exceeded with url: /session/ad00344a5049b0f25feea98877a13506/title (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1092d81d0>: Failed to establish a new connection: [Errno 61] Connection refused'))",
+      "time" : {
+        "start" : 1717249284653,
+        "stop" : 1717249291380,
+        "duration" : 6727
+      }
+    }, {
+      "uid" : "ad166b3f6ed91510",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717248841053,
+        "stop" : 1717248880925,
+        "duration" : 39872
+      }
+    }, {
+      "uid" : "b92b13f4fd1ace22",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717248666813,
+        "stop" : 1717248673860,
+        "duration" : 7047
+      }
+    }, {
+      "uid" : "df5477b2a4ed0ea8",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717248331109,
+        "stop" : 1717248369717,
+        "duration" : 38608
+      }
+    }, {
+      "uid" : "6ace595029f9038c",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717246725451,
+        "stop" : 1717246732502,
+        "duration" : 7051
+      }
+    }, {
+      "uid" : "b0d50d48cbd72ce3",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717246381265,
+        "stop" : 1717246420493,
+        "duration" : 39228
+      }
+    }, {
+      "uid" : "95a1949dfe3dca7d",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717246042659,
+        "stop" : 1717246079663,
+        "duration" : 37004
+      }
+    }, {
+      "uid" : "453d3603b28740b",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717245879831,
+        "stop" : 1717245886885,
+        "duration" : 7054
+      }
+    }, {
+      "uid" : "9db9b1e669ac5e14",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717245542923,
+        "stop" : 1717245580405,
+        "duration" : 37482
+      }
+    }, {
+      "uid" : "41d1add3432e7d9d",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.WebDriverException: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x000000010d9cd6c8 chromedriver + 6149832\n1   chromedriver                        0x000000010d9c4cea chromedriver + 6114538\n2   chromedriver                        0x000000010d451d5c chromedriver + 400732\n3   chromedriver                        0x000000010d449ab7 chromedriver + 367287\n4   chromedriver                        0x000000010d439364 chromedriver + 299876\n5   chromedriver                        0x000000010d43a92a chromedriver + 305450\n6   chromedriver                        0x000000010d43960a chromedriver + 300554\n7   chromedriver                        0x000000010d438bd9 chromedriver + 297945\n8   chromedriver                        0x000000010d438b7b chromedriver + 297851\n9   chromedriver                        0x000000010d436c23 chromedriver + 289827\n10  chromedriver                        0x000000010d436f3a chromedriver + 290618\n11  chromedriver                        0x000000010d4547b7 chromedriver + 411575\n12  chromedriver                        0x000000010d4e1da5 chromedriver + 990629\n13  chromedriver                        0x000000010d4c1cb2 chromedriver + 859314\n14  chromedriver                        0x000000010d4e10db chromedriver + 987355\n15  chromedriver                        0x000000010d4c1a53 chromedriver + 858707\n16  chromedriver                        0x000000010d4916d5 chromedriver + 661205\n17  chromedriver                        0x000000010d491f6e chromedriver + 663406\n18  chromedriver                        0x000000010d98ed00 chromedriver + 5893376\n19  chromedriver                        0x000000010d9944cc chromedriver + 5915852\n20  chromedriver                        0x000000010d9708c4 chromedriver + 5769412\n21  chromedriver                        0x000000010d994f99 chromedriver + 5918617\n22  chromedriver                        0x000000010d961ed4 chromedriver + 5709524\n23  chromedriver                        0x000000010d9b5018 chromedriver + 6049816\n24  chromedriver                        0x000000010d9b51d7 chromedriver + 6050263\n25  chromedriver                        0x000000010d9c489e chromedriver + 6113438\n26  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n27  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717245356805,
+        "stop" : 1717245356805,
+        "duration" : 0
+      }
+    }, {
+      "uid" : "da725389fc7aec0e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717231944590,
+        "stop" : 1717231982180,
+        "duration" : 37590
+      }
+    }, {
+      "uid" : "fa669bd418ba02f6",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717231432201,
+        "stop" : 1717231469822,
+        "duration" : 37621
+      }
+    }, {
+      "uid" : "9757d6a07050f145",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x00000001069436b8 chromedriver + 6149816\n1   chromedriver                        0x000000010693acda chromedriver + 6114522\n2   chromedriver                        0x00000001063c7d5c chromedriver + 400732\n3   chromedriver                        0x000000010639d294 chromedriver + 225940\n4   chromedriver                        0x00000001064406fd chromedriver + 894717\n5   chromedriver                        0x0000000106456a98 chromedriver + 985752\n6   chromedriver                        0x0000000106437a53 chromedriver + 858707\n7   chromedriver                        0x00000001064076d5 chromedriver + 661205\n8   chromedriver                        0x0000000106407f6e chromedriver + 663406\n9   chromedriver                        0x0000000106904cf0 chromedriver + 5893360\n10  chromedriver                        0x000000010690a4bc chromedriver + 5915836\n11  chromedriver                        0x00000001068e68b4 chromedriver + 5769396\n12  chromedriver                        0x000000010690af89 chromedriver + 5918601\n13  chromedriver                        0x00000001068d7ec4 chromedriver + 5709508\n14  chromedriver                        0x000000010692b008 chromedriver + 6049800\n15  chromedriver                        0x000000010692b1c7 chromedriver + 6050247\n16  chromedriver                        0x000000010693a88e chromedriver + 6113422\n17  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717231284622,
+        "stop" : 1717231289631,
+        "duration" : 5009
+      }
+    }, {
+      "uid" : "7f65dabc06e8da2",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in 'Login'",
+      "time" : {
+        "start" : 1717231127731,
+        "stop" : 1717231140731,
+        "duration" : 13000
+      }
+    }, {
+      "uid" : "70e1832e9bcc7c86",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717228945178,
+        "stop" : 1717228952231,
+        "duration" : 7053
+      }
+    }, {
+      "uid" : "90a58c40762d8bf8",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717228700753,
+        "stop" : 1717228707794,
+        "duration" : 7041
+      }
+    }, {
+      "uid" : "5179d6915e52ccb0",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717228394209,
+        "stop" : 1717228401303,
+        "duration" : 7094
+      }
+    }, {
+      "uid" : "2ada8693735c02e8",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717228244274,
+        "stop" : 1717228251322,
+        "duration" : 7048
+      }
+    }, {
+      "uid" : "1b692b1b363e4417",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717227877557,
+        "stop" : 1717227884605,
+        "duration" : 7048
+      }
+    }, {
+      "uid" : "14ec785d58163c7e",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717227701433,
+        "stop" : 1717227708484,
+        "duration" : 7051
+      }
+    }, {
+      "uid" : "2f7b74566d01fe5e",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717227402304,
+        "stop" : 1717227409357,
+        "duration" : 7053
+      }
+    }, {
+      "uid" : "38d9558a7666c198",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717227275676,
+        "stop" : 1717227282736,
+        "duration" : 7060
+      }
+    }, {
+      "uid" : "e690398eb05aa13e",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717226926163,
+        "stop" : 1717226933237,
+        "duration" : 7074
+      }
+    }, {
+      "uid" : "da1a44dad5af4822",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717226783759,
+        "stop" : 1717226790812,
+        "duration" : 7053
+      }
+    }, {
+      "uid" : "59715b72f0643af1",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717226168110,
+        "stop" : 1717226175163,
+        "duration" : 7053
+      }
+    }, {
+      "uid" : "5d7cc5c899cb8573",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717225644389,
+        "stop" : 1717225651476,
+        "duration" : 7087
+      }
+    }, {
+      "uid" : "fdbddc680814982b",
+      "status" : "failed",
+      "statusDetails" : "AssertionError: assert 'Dashboard' in ''",
+      "time" : {
+        "start" : 1717225372937,
+        "stop" : 1717225380024,
+        "duration" : 7087
+      }
+    }, {
+      "uid" : "9a14fd15a4c7de0f",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=125.0.6422.112)\nStacktrace:\n0   chromedriver                        0x0000000105a666b8 chromedriver + 6149816\n1   chromedriver                        0x0000000105a5dcda chromedriver + 6114522\n2   chromedriver                        0x00000001054ead5c chromedriver + 400732\n3   chromedriver                        0x00000001054c0294 chromedriver + 225940\n4   chromedriver                        0x00000001055636fd chromedriver + 894717\n5   chromedriver                        0x0000000105579a98 chromedriver + 985752\n6   chromedriver                        0x000000010555aa53 chromedriver + 858707\n7   chromedriver                        0x000000010552a6d5 chromedriver + 661205\n8   chromedriver                        0x000000010552af6e chromedriver + 663406\n9   chromedriver                        0x0000000105a27cf0 chromedriver + 5893360\n10  chromedriver                        0x0000000105a2d4bc chromedriver + 5915836\n11  chromedriver                        0x0000000105a098b4 chromedriver + 5769396\n12  chromedriver                        0x0000000105a2df89 chromedriver + 5918601\n13  chromedriver                        0x00000001059faec4 chromedriver + 5709508\n14  chromedriver                        0x0000000105a4e008 chromedriver + 6049800\n15  chromedriver                        0x0000000105a4e1c7 chromedriver + 6050247\n16  chromedriver                        0x0000000105a5d88e chromedriver + 6113422\n17  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717225259452,
+        "stop" : 1717225264453,
+        "duration" : 5001
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "f229d3c7ab1c7106.json",
+  "parameterValues" : [ ]
+}

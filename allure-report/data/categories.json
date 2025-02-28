@@ -1,0 +1,26 @@
+{
+  "uid" : "4b4757e66a1912dae1a509f688f20b0f",
+  "children" : [ {
+    "name" : "Test defects",
+    "children" : [ {
+      "name" : "selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\".//input[@id='file-upload']\"}\n  (Session info: chrome=125.0.6422.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x00000001066996c8 chromedriver + 6149832\n1   chromedriver                        0x0000000106690cea chromedriver + 6114538\n2   chromedriver                        0x000000010611dd5c chromedriver + 400732\n3   chromedriver                        0x000000010616aaa5 chromedriver + 715429\n4   chromedriver                        0x000000010616abf1 chromedriver + 715761\n5   chromedriver                        0x00000001061afdd4 chromedriver + 998868\n6   chromedriver                        0x000000010618dcdd chromedriver + 859357\n7   chromedriver                        0x00000001061ad0db chromedriver + 987355\n8   chromedriver                        0x000000010618da53 chromedriver + 858707\n9   chromedriver                        0x000000010615d6d5 chromedriver + 661205\n10  chromedriver                        0x000000010615df6e chromedriver + 663406\n11  chromedriver                        0x000000010665ad00 chromedriver + 5893376\n12  chromedriver                        0x00000001066604cc chromedriver + 5915852\n13  chromedriver                        0x000000010663c8c4 chromedriver + 5769412\n14  chromedriver                        0x0000000106660f99 chromedriver + 5918617\n15  chromedriver                        0x000000010662ded4 chromedriver + 5709524\n16  chromedriver                        0x0000000106681018 chromedriver + 6049816\n17  chromedriver                        0x00000001066811d7 chromedriver + 6050263\n18  chromedriver                        0x000000010669089e chromedriver + 6113438\n19  libsystem_pthread.dylib             0x00007ff80f6ff18b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff80f6faae3 thread_start + 15",
+      "children" : [ {
+        "name" : "test_verification[get_mylogindata0]",
+        "uid" : "e8ead56dfbe1e083",
+        "parentUid" : "fe18289e44a5dc9831861a7ff9d74093",
+        "status" : "broken",
+        "time" : {
+          "start" : 1716920013743,
+          "stop" : 1716920171650,
+          "duration" : 157907
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+      } ],
+      "uid" : "fe18289e44a5dc9831861a7ff9d74093"
+    } ],
+    "uid" : "bdbf199525818fae7a8651db9eafe741"
+  } ],
+  "name" : "categories"
+}

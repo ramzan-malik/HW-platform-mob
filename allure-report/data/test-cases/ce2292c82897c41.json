@@ -1,0 +1,63 @@
+{
+  "uid" : "ce2292c82897c41",
+  "name" : "test_user_profile[get_mylogindata0]",
+  "fullName" : "testcases.testcases_IU_side.test_profile.TestUserProfile#test_user_profile",
+  "time" : {
+    "start" : 1716402115620,
+    "stop" : 1716402211589,
+    "duration" : 95969
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "get_mylogindata",
+    "time" : {
+      "start" : 1716402115618,
+      "stop" : 1716402115618,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  }, {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1716402107214,
+      "stop" : 1716402115617,
+      "duration" : 8403
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "get_mylogindata",
+    "value" : "('qa_automation83', 'Admin@12345')"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "ce2292c82897c41.json",
+  "parameterValues" : [ "('qa_automation83', 'Admin@12345')" ]
+}

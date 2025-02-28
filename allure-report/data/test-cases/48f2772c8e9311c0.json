@@ -1,0 +1,110 @@
+{
+  "uid" : "48f2772c8e9311c0",
+  "name" : "test_support[get_mylogindata0]",
+  "fullName" : "testcases.testcases_IU_side.test_support.TestSupport#test_support",
+  "historyId" : "2d6706c1bd54e5376f9e7588b39f4b69",
+  "time" : {
+    "start" : 1716991731894,
+    "stop" : 1716991824689,
+    "duration" : 92795
+  },
+  "status" : "failed",
+  "statusMessage" : "AssertionError: assert 'Frequently Asked Questions' in ''\n +  where '' = <selenium.webdriver.remote.webelement.WebElement (session=\"e77b00398d2328db75301db1d6030749\", element=\"f.E941A03DB3B7C6BD9C0D5374EA694865.d.A2C5A7FB82688CE46BA930C83139B692.e.114\")>.text\n +    where <selenium.webdriver.remote.webelement.WebElement (session=\"e77b00398d2328db75301db1d6030749\", element=\"f.E941A03DB3B7C6BD9C0D5374EA694865.d.A2C5A7FB82688CE46BA930C83139B692.e.114\")> = <bound method WebDriver.find_element of <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>>('xpath', \"//h4[contains(.,'Frequently Asked Questions')]\")\n +      where <bound method WebDriver.find_element of <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>> = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>.find_element\n +        where <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")> = <testcases.testcases_IU_side.test_support.TestSupport object at 0x10f33c350>.driver\n +      and   'xpath' = By.XPATH",
+  "statusTrace" : "self = <testcases.testcases_IU_side.test_support.TestSupport object at 0x10f33c350>, get_mylogindata = ('qa_automation83', 'Admin@12345')\n\n    def test_support(self, get_mylogindata):\n    \n        try:\n            self.driver.get(\"https://platform.hijazworlddev.com/login\")\n            time.sleep(1)\n            self.driver.find_element(By.XPATH, \"//span[contains(@aria-label, 'Close icon')]\").click()\n            time.sleep(2)\n            BaseClass.login_to_page(self, get_mylogindata)\n            global support\n            support = Support(self.driver)\n            global course\n            course = Courses(self.driver)\n            login = Login(self.driver)\n            base_class = BaseClass()\n            all_menu = AllMenu(self.driver)\n    \n            action = ActionChains(self.driver)\n    \n            try:\n                action.move_to_element(login.proceed_btn()).click().perform()\n                time.sleep(3)\n    \n            except Exception as e:\n                print(f\" An Exception Occurred: {e}\")\n    \n            try:\n                action.move_to_element(login.privacy_policy_btn()).click().perform()\n                time.sleep(3)\n    \n            except Exception as e:\n                print(f\" An Exception Occurred: {e}\")\n    \n            try:\n                action.move_to_element(login.notification_close_btn()).click().perform()\n                time.sleep(3)\n    \n            except Exception as e:\n                print(f\" An Exception Occurred: {e}\")\n    \n            try:\n                action.move_to_element(login.proceed_btn()).click().perform()\n                time.sleep(3)\n    \n            except Exception as e:\n                print(f\" An Exception Occurred: {e}\")\n    \n            try:\n                base_class.SelectByValue(login.select_country(), \"United Kingdom\")\n                time.sleep(1.5)\n                login.select_salary_scale().click()\n                login.salary_scale_acknowledgement_checkbox().click()\n                time.sleep(2)\n                login.proceed_btn_2().click()\n                time.sleep(2)\n    \n            except Exception as e:\n                print(f\" An Exception Occurred: {e}\")\n    \n        except Exception as e:\n            pytest.fail(f\" An Exception Occurred: {e}\")\n    \n        time.sleep(2)\n        all_menu.menu_icon().click()\n        time.sleep(2)\n        action.move_to_element(all_menu.support_menu()).click().perform()\n        time.sleep(2)\n    \n>       assert \"Frequently Asked Questions\" in self.driver.find_element(By.XPATH, \"//h4[contains(.,'Frequently Asked Questions')]\").text\nE       assert 'Frequently Asked Questions' in ''\nE        +  where '' = <selenium.webdriver.remote.webelement.WebElement (session=\"e77b00398d2328db75301db1d6030749\", element=\"f.E941A03DB3B7C6BD9C0D5374EA694865.d.A2C5A7FB82688CE46BA930C83139B692.e.114\")>.text\nE        +    where <selenium.webdriver.remote.webelement.WebElement (session=\"e77b00398d2328db75301db1d6030749\", element=\"f.E941A03DB3B7C6BD9C0D5374EA694865.d.A2C5A7FB82688CE46BA930C83139B692.e.114\")> = <bound method WebDriver.find_element of <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>>('xpath', \"//h4[contains(.,'Frequently Asked Questions')]\")\nE        +      where <bound method WebDriver.find_element of <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>> = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>.find_element\nE        +        where <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")> = <testcases.testcases_IU_side.test_support.TestSupport object at 0x10f33c350>.driver\nE        +      and   'xpath' = By.XPATH\n\ntestcases/testcases_IU_side/test_support.py:89: AssertionError",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1716991725926,
+      "stop" : 1716991731892,
+      "duration" : 5966
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  }, {
+    "name" : "get_mylogindata",
+    "time" : {
+      "start" : 1716991731892,
+      "stop" : 1716991731892,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "failed",
+    "statusMessage" : "AssertionError: assert 'Frequently Asked Questions' in ''\n +  where '' = <selenium.webdriver.remote.webelement.WebElement (session=\"e77b00398d2328db75301db1d6030749\", element=\"f.E941A03DB3B7C6BD9C0D5374EA694865.d.A2C5A7FB82688CE46BA930C83139B692.e.114\")>.text\n +    where <selenium.webdriver.remote.webelement.WebElement (session=\"e77b00398d2328db75301db1d6030749\", element=\"f.E941A03DB3B7C6BD9C0D5374EA694865.d.A2C5A7FB82688CE46BA930C83139B692.e.114\")> = <bound method WebDriver.find_element of <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>>('xpath', \"//h4[contains(.,'Frequently Asked Questions')]\")\n +      where <bound method WebDriver.find_element of <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>> = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>.find_element\n +        where <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")> = <testcases.testcases_IU_side.test_support.TestSupport object at 0x10f33c350>.driver\n +      and   'xpath' = By.XPATH",
+    "statusTrace" : "self = <testcases.testcases_IU_side.test_support.TestSupport object at 0x10f33c350>, get_mylogindata = ('qa_automation83', 'Admin@12345')\n\n    def test_support(self, get_mylogindata):\n    \n        try:\n            self.driver.get(\"https://platform.hijazworlddev.com/login\")\n            time.sleep(1)\n            self.driver.find_element(By.XPATH, \"//span[contains(@aria-label, 'Close icon')]\").click()\n            time.sleep(2)\n            BaseClass.login_to_page(self, get_mylogindata)\n            global support\n            support = Support(self.driver)\n            global course\n            course = Courses(self.driver)\n            login = Login(self.driver)\n            base_class = BaseClass()\n            all_menu = AllMenu(self.driver)\n    \n            action = ActionChains(self.driver)\n    \n            try:\n                action.move_to_element(login.proceed_btn()).click().perform()\n                time.sleep(3)\n    \n            except Exception as e:\n                print(f\" An Exception Occurred: {e}\")\n    \n            try:\n                action.move_to_element(login.privacy_policy_btn()).click().perform()\n                time.sleep(3)\n    \n            except Exception as e:\n                print(f\" An Exception Occurred: {e}\")\n    \n            try:\n                action.move_to_element(login.notification_close_btn()).click().perform()\n                time.sleep(3)\n    \n            except Exception as e:\n                print(f\" An Exception Occurred: {e}\")\n    \n            try:\n                action.move_to_element(login.proceed_btn()).click().perform()\n                time.sleep(3)\n    \n            except Exception as e:\n                print(f\" An Exception Occurred: {e}\")\n    \n            try:\n                base_class.SelectByValue(login.select_country(), \"United Kingdom\")\n                time.sleep(1.5)\n                login.select_salary_scale().click()\n                login.salary_scale_acknowledgement_checkbox().click()\n                time.sleep(2)\n                login.proceed_btn_2().click()\n                time.sleep(2)\n    \n            except Exception as e:\n                print(f\" An Exception Occurred: {e}\")\n    \n        except Exception as e:\n            pytest.fail(f\" An Exception Occurred: {e}\")\n    \n        time.sleep(2)\n        all_menu.menu_icon().click()\n        time.sleep(2)\n        action.move_to_element(all_menu.support_menu()).click().perform()\n        time.sleep(2)\n    \n>       assert \"Frequently Asked Questions\" in self.driver.find_element(By.XPATH, \"//h4[contains(.,'Frequently Asked Questions')]\").text\nE       assert 'Frequently Asked Questions' in ''\nE        +  where '' = <selenium.webdriver.remote.webelement.WebElement (session=\"e77b00398d2328db75301db1d6030749\", element=\"f.E941A03DB3B7C6BD9C0D5374EA694865.d.A2C5A7FB82688CE46BA930C83139B692.e.114\")>.text\nE        +    where <selenium.webdriver.remote.webelement.WebElement (session=\"e77b00398d2328db75301db1d6030749\", element=\"f.E941A03DB3B7C6BD9C0D5374EA694865.d.A2C5A7FB82688CE46BA930C83139B692.e.114\")> = <bound method WebDriver.find_element of <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>>('xpath', \"//h4[contains(.,'Frequently Asked Questions')]\")\nE        +      where <bound method WebDriver.find_element of <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>> = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")>.find_element\nE        +        where <selenium.webdriver.chrome.webdriver.WebDriver (session=\"e77b00398d2328db75301db1d6030749\")> = <testcases.testcases_IU_side.test_support.TestSupport object at 0x10f33c350>.driver\nE        +      and   'xpath' = By.XPATH\n\ntestcases/testcases_IU_side/test_support.py:89: AssertionError",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "c0b20c9bda4f638f",
+      "name" : "log",
+      "source" : "c0b20c9bda4f638f.txt",
+      "type" : "text/plain",
+      "size" : 56
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : true,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_support"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestSupport"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "1576-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.test_support"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "get_mylogindata",
+    "value" : "('qa_automation83', 'Admin@12345')"
+  } ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "48f2772c8e9311c0.json",
+  "parameterValues" : [ "('qa_automation83', 'Admin@12345')" ]
+}

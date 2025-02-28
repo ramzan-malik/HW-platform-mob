@@ -1,0 +1,432 @@
+{
+  "uid" : "1e8a4ab89f27f0b4",
+  "name" : "test_signup_authentication",
+  "fullName" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp#test_signup_authentication",
+  "historyId" : "39e25164804763cd6b89c98f6fc121bb",
+  "time" : {
+    "start" : 1717255796126,
+    "stop" : 1717255861819,
+    "duration" : 65693
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1717255723281,
+      "stop" : 1717255732336,
+      "duration" : 9055
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_regression_complete_flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRegressionSignUp"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "8353-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "4bfc4a0477229bb9",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x0000000102e906b8 chromedriver + 6149816\n1   chromedriver                        0x0000000102e87cda chromedriver + 6114522\n2   chromedriver                        0x0000000102914d5c chromedriver + 400732\n3   chromedriver                        0x000000010291a5a3 chromedriver + 423331\n4   chromedriver                        0x000000010291c34f chromedriver + 430927\n5   chromedriver                        0x000000010291c3fc chromedriver + 431100\n6   chromedriver                        0x000000010296376a chromedriver + 722794\n7   chromedriver                        0x0000000102956511 chromedriver + 668945\n8   chromedriver                        0x0000000102984cb2 chromedriver + 859314\n9   chromedriver                        0x0000000102955fe8 chromedriver + 667624\n10  chromedriver                        0x0000000102984e6e chromedriver + 859758\n11  chromedriver                        0x00000001029a40db chromedriver + 987355\n12  chromedriver                        0x0000000102984a53 chromedriver + 858707\n13  chromedriver                        0x00000001029546d5 chromedriver + 661205\n14  chromedriver                        0x0000000102954f6e chromedriver + 663406\n15  chromedriver                        0x0000000102e51cf0 chromedriver + 5893360\n16  chromedriver                        0x0000000102e574bc chromedriver + 5915836\n17  chromedriver                        0x0000000102e338b4 chromedriver + 5769396\n18  chromedriver                        0x0000000102e57f89 chromedriver + 5918601\n19  chromedriver                        0x0000000102e24ec4 chromedriver + 5709508\n20  chromedriver                        0x0000000102e78008 chromedriver + 6049800\n21  chromedriver                        0x0000000102e781c7 chromedriver + 6050247\n22  chromedriver                        0x0000000102e8788e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717255282792,
+        "stop" : 1717255325085,
+        "duration" : 42293
+      }
+    }, {
+      "uid" : "91bbd9501879cf9c",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717251149055,
+        "stop" : 1717251210433,
+        "duration" : 61378
+      }
+    }, {
+      "uid" : "a9c4b8c84347590f",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x0000000107f3e6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000107f35cda chromedriver + 6114522\n2   chromedriver                        0x00000001079c2d5c chromedriver + 400732\n3   chromedriver                        0x00000001079c85a3 chromedriver + 423331\n4   chromedriver                        0x00000001079ca34f chromedriver + 430927\n5   chromedriver                        0x00000001079ca3fc chromedriver + 431100\n6   chromedriver                        0x0000000107a1176a chromedriver + 722794\n7   chromedriver                        0x0000000107a04511 chromedriver + 668945\n8   chromedriver                        0x0000000107a32cb2 chromedriver + 859314\n9   chromedriver                        0x0000000107a03fe8 chromedriver + 667624\n10  chromedriver                        0x0000000107a32e6e chromedriver + 859758\n11  chromedriver                        0x0000000107a520db chromedriver + 987355\n12  chromedriver                        0x0000000107a32a53 chromedriver + 858707\n13  chromedriver                        0x0000000107a026d5 chromedriver + 661205\n14  chromedriver                        0x0000000107a02f6e chromedriver + 663406\n15  chromedriver                        0x0000000107effcf0 chromedriver + 5893360\n16  chromedriver                        0x0000000107f054bc chromedriver + 5915836\n17  chromedriver                        0x0000000107ee18b4 chromedriver + 5769396\n18  chromedriver                        0x0000000107f05f89 chromedriver + 5918601\n19  chromedriver                        0x0000000107ed2ec4 chromedriver + 5709508\n20  chromedriver                        0x0000000107f26008 chromedriver + 6049800\n21  chromedriver                        0x0000000107f261c7 chromedriver + 6050247\n22  chromedriver                        0x0000000107f3588e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717250928449,
+        "stop" : 1717250955529,
+        "duration" : 27080
+      }
+    }, {
+      "uid" : "d9fbe2bd061816bd",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x00000001054a86b8 chromedriver + 6149816\n1   chromedriver                        0x000000010549fcda chromedriver + 6114522\n2   chromedriver                        0x0000000104f2cd5c chromedriver + 400732\n3   chromedriver                        0x0000000104f325a3 chromedriver + 423331\n4   chromedriver                        0x0000000104f3434f chromedriver + 430927\n5   chromedriver                        0x0000000104f343fc chromedriver + 431100\n6   chromedriver                        0x0000000104f7b76a chromedriver + 722794\n7   chromedriver                        0x0000000104f6e511 chromedriver + 668945\n8   chromedriver                        0x0000000104f9ccb2 chromedriver + 859314\n9   chromedriver                        0x0000000104f6dfe8 chromedriver + 667624\n10  chromedriver                        0x0000000104f9ce6e chromedriver + 859758\n11  chromedriver                        0x0000000104fbc0db chromedriver + 987355\n12  chromedriver                        0x0000000104f9ca53 chromedriver + 858707\n13  chromedriver                        0x0000000104f6c6d5 chromedriver + 661205\n14  chromedriver                        0x0000000104f6cf6e chromedriver + 663406\n15  chromedriver                        0x0000000105469cf0 chromedriver + 5893360\n16  chromedriver                        0x000000010546f4bc chromedriver + 5915836\n17  chromedriver                        0x000000010544b8b4 chromedriver + 5769396\n18  chromedriver                        0x000000010546ff89 chromedriver + 5918601\n19  chromedriver                        0x000000010543cec4 chromedriver + 5709508\n20  chromedriver                        0x0000000105490008 chromedriver + 6049800\n21  chromedriver                        0x00000001054901c7 chromedriver + 6050247\n22  chromedriver                        0x000000010549f88e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717250804156,
+        "stop" : 1717250828212,
+        "duration" : 24056
+      }
+    }, {
+      "uid" : "b9ec76dae2ad4c20",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x00000001074c26b8 chromedriver + 6149816\n1   chromedriver                        0x00000001074b9cda chromedriver + 6114522\n2   chromedriver                        0x0000000106f46d5c chromedriver + 400732\n3   chromedriver                        0x0000000106f4c5a3 chromedriver + 423331\n4   chromedriver                        0x0000000106f4e34f chromedriver + 430927\n5   chromedriver                        0x0000000106f4e3fc chromedriver + 431100\n6   chromedriver                        0x0000000106f9576a chromedriver + 722794\n7   chromedriver                        0x0000000106f88511 chromedriver + 668945\n8   chromedriver                        0x0000000106fb6cb2 chromedriver + 859314\n9   chromedriver                        0x0000000106f87fe8 chromedriver + 667624\n10  chromedriver                        0x0000000106fb6e6e chromedriver + 859758\n11  chromedriver                        0x0000000106fd60db chromedriver + 987355\n12  chromedriver                        0x0000000106fb6a53 chromedriver + 858707\n13  chromedriver                        0x0000000106f866d5 chromedriver + 661205\n14  chromedriver                        0x0000000106f86f6e chromedriver + 663406\n15  chromedriver                        0x0000000107483cf0 chromedriver + 5893360\n16  chromedriver                        0x00000001074894bc chromedriver + 5915836\n17  chromedriver                        0x00000001074658b4 chromedriver + 5769396\n18  chromedriver                        0x0000000107489f89 chromedriver + 5918601\n19  chromedriver                        0x0000000107456ec4 chromedriver + 5709508\n20  chromedriver                        0x00000001074aa008 chromedriver + 6049800\n21  chromedriver                        0x00000001074aa1c7 chromedriver + 6050247\n22  chromedriver                        0x00000001074b988e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717250652358,
+        "stop" : 1717250684334,
+        "duration" : 31976
+      }
+    }, {
+      "uid" : "ba8b6797b85972f2",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x0000000101eae6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000101ea5cda chromedriver + 6114522\n2   chromedriver                        0x0000000101932d5c chromedriver + 400732\n3   chromedriver                        0x00000001019385a3 chromedriver + 423331\n4   chromedriver                        0x000000010193a34f chromedriver + 430927\n5   chromedriver                        0x000000010193a3fc chromedriver + 431100\n6   chromedriver                        0x000000010198176a chromedriver + 722794\n7   chromedriver                        0x0000000101974511 chromedriver + 668945\n8   chromedriver                        0x00000001019a2cb2 chromedriver + 859314\n9   chromedriver                        0x0000000101973fe8 chromedriver + 667624\n10  chromedriver                        0x00000001019a2e6e chromedriver + 859758\n11  chromedriver                        0x00000001019c20db chromedriver + 987355\n12  chromedriver                        0x00000001019a2a53 chromedriver + 858707\n13  chromedriver                        0x00000001019726d5 chromedriver + 661205\n14  chromedriver                        0x0000000101972f6e chromedriver + 663406\n15  chromedriver                        0x0000000101e6fcf0 chromedriver + 5893360\n16  chromedriver                        0x0000000101e754bc chromedriver + 5915836\n17  chromedriver                        0x0000000101e518b4 chromedriver + 5769396\n18  chromedriver                        0x0000000101e75f89 chromedriver + 5918601\n19  chromedriver                        0x0000000101e42ec4 chromedriver + 5709508\n20  chromedriver                        0x0000000101e96008 chromedriver + 6049800\n21  chromedriver                        0x0000000101e961c7 chromedriver + 6050247\n22  chromedriver                        0x0000000101ea588e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717250467538,
+        "stop" : 1717250523311,
+        "duration" : 55773
+      }
+    }, {
+      "uid" : "a798261e66c3ecb",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717249921112,
+        "stop" : 1717249985059,
+        "duration" : 63947
+      }
+    }, {
+      "uid" : "d85dbe5b4c44999b",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x000000010593c6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000105933cda chromedriver + 6114522\n2   chromedriver                        0x00000001053c0d5c chromedriver + 400732\n3   chromedriver                        0x00000001053c65a3 chromedriver + 423331\n4   chromedriver                        0x00000001053c834f chromedriver + 430927\n5   chromedriver                        0x00000001053c83fc chromedriver + 431100\n6   chromedriver                        0x000000010540f76a chromedriver + 722794\n7   chromedriver                        0x0000000105402511 chromedriver + 668945\n8   chromedriver                        0x0000000105430cb2 chromedriver + 859314\n9   chromedriver                        0x0000000105401fe8 chromedriver + 667624\n10  chromedriver                        0x0000000105430e6e chromedriver + 859758\n11  chromedriver                        0x00000001054500db chromedriver + 987355\n12  chromedriver                        0x0000000105430a53 chromedriver + 858707\n13  chromedriver                        0x00000001054006d5 chromedriver + 661205\n14  chromedriver                        0x0000000105400f6e chromedriver + 663406\n15  chromedriver                        0x00000001058fdcf0 chromedriver + 5893360\n16  chromedriver                        0x00000001059034bc chromedriver + 5915836\n17  chromedriver                        0x00000001058df8b4 chromedriver + 5769396\n18  chromedriver                        0x0000000105903f89 chromedriver + 5918601\n19  chromedriver                        0x00000001058d0ec4 chromedriver + 5709508\n20  chromedriver                        0x0000000105924008 chromedriver + 6049800\n21  chromedriver                        0x00000001059241c7 chromedriver + 6050247\n22  chromedriver                        0x000000010593388e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717249776464,
+        "stop" : 1717249805907,
+        "duration" : 29443
+      }
+    }, {
+      "uid" : "1188f333159e5e8f",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x0000000103e666b8 chromedriver + 6149816\n1   chromedriver                        0x0000000103e5dcda chromedriver + 6114522\n2   chromedriver                        0x00000001038ead5c chromedriver + 400732\n3   chromedriver                        0x00000001038f05a3 chromedriver + 423331\n4   chromedriver                        0x00000001038f234f chromedriver + 430927\n5   chromedriver                        0x00000001038f23fc chromedriver + 431100\n6   chromedriver                        0x000000010393976a chromedriver + 722794\n7   chromedriver                        0x000000010392c511 chromedriver + 668945\n8   chromedriver                        0x000000010395acb2 chromedriver + 859314\n9   chromedriver                        0x000000010392bfe8 chromedriver + 667624\n10  chromedriver                        0x000000010395ae6e chromedriver + 859758\n11  chromedriver                        0x000000010397a0db chromedriver + 987355\n12  chromedriver                        0x000000010395aa53 chromedriver + 858707\n13  chromedriver                        0x000000010392a6d5 chromedriver + 661205\n14  chromedriver                        0x000000010392af6e chromedriver + 663406\n15  chromedriver                        0x0000000103e27cf0 chromedriver + 5893360\n16  chromedriver                        0x0000000103e2d4bc chromedriver + 5915836\n17  chromedriver                        0x0000000103e098b4 chromedriver + 5769396\n18  chromedriver                        0x0000000103e2df89 chromedriver + 5918601\n19  chromedriver                        0x0000000103dfaec4 chromedriver + 5709508\n20  chromedriver                        0x0000000103e4e008 chromedriver + 6049800\n21  chromedriver                        0x0000000103e4e1c7 chromedriver + 6050247\n22  chromedriver                        0x0000000103e5d88e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717249656328,
+        "stop" : 1717249690538,
+        "duration" : 34210
+      }
+    }, {
+      "uid" : "9131dfb85292d8f1",
+      "status" : "broken",
+      "statusDetails" : "urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=62798): Max retries exceeded with url: /session/23fa9a4264a3d460241fa7fa82c099b9/execute/sync (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1101e6590>: Failed to establish a new connection: [Errno 61] Connection refused'))",
+      "time" : {
+        "start" : 1717249554934,
+        "stop" : 1717249554938,
+        "duration" : 4
+      }
+    }, {
+      "uid" : "6a983c1a84fb427e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717249385028,
+        "stop" : 1717249444394,
+        "duration" : 59366
+      }
+    }, {
+      "uid" : "15c147ac7f52af74",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.TimeoutException: Message: \nStacktrace:\n0   chromedriver                        0x0000000102e5f6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000102e56cda chromedriver + 6114522\n2   chromedriver                        0x00000001028e3d5c chromedriver + 400732\n3   chromedriver                        0x0000000102930aa5 chromedriver + 715429\n4   chromedriver                        0x0000000102930bf1 chromedriver + 715761\n5   chromedriver                        0x0000000102975dd4 chromedriver + 998868\n6   chromedriver                        0x0000000102953cdd chromedriver + 859357\n7   chromedriver                        0x00000001029730db chromedriver + 987355\n8   chromedriver                        0x0000000102953a53 chromedriver + 858707\n9   chromedriver                        0x00000001029236d5 chromedriver + 661205\n10  chromedriver                        0x0000000102923f6e chromedriver + 663406\n11  chromedriver                        0x0000000102e20cf0 chromedriver + 5893360\n12  chromedriver                        0x0000000102e264bc chromedriver + 5915836\n13  chromedriver                        0x0000000102e028b4 chromedriver + 5769396\n14  chromedriver                        0x0000000102e26f89 chromedriver + 5918601\n15  chromedriver                        0x0000000102df3ec4 chromedriver + 5709508\n16  chromedriver                        0x0000000102e47008 chromedriver + 6049800\n17  chromedriver                        0x0000000102e471c7 chromedriver + 6050247\n18  chromedriver                        0x0000000102e5688e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717249227153,
+        "stop" : 1717249284611,
+        "duration" : 57458
+      }
+    }, {
+      "uid" : "c4d7bc999a1e5412",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717248770446,
+        "stop" : 1717248841052,
+        "duration" : 70606
+      }
+    }, {
+      "uid" : "95e091b6f7cc6068",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x00000001065f56b8 chromedriver + 6149816\n1   chromedriver                        0x00000001065eccda chromedriver + 6114522\n2   chromedriver                        0x0000000106079d5c chromedriver + 400732\n3   chromedriver                        0x000000010607f5a3 chromedriver + 423331\n4   chromedriver                        0x000000010608134f chromedriver + 430927\n5   chromedriver                        0x00000001060813fc chromedriver + 431100\n6   chromedriver                        0x00000001060c876a chromedriver + 722794\n7   chromedriver                        0x00000001060bb511 chromedriver + 668945\n8   chromedriver                        0x00000001060e9cb2 chromedriver + 859314\n9   chromedriver                        0x00000001060bafe8 chromedriver + 667624\n10  chromedriver                        0x00000001060e9e6e chromedriver + 859758\n11  chromedriver                        0x00000001061090db chromedriver + 987355\n12  chromedriver                        0x00000001060e9a53 chromedriver + 858707\n13  chromedriver                        0x00000001060b96d5 chromedriver + 661205\n14  chromedriver                        0x00000001060b9f6e chromedriver + 663406\n15  chromedriver                        0x00000001065b6cf0 chromedriver + 5893360\n16  chromedriver                        0x00000001065bc4bc chromedriver + 5915836\n17  chromedriver                        0x00000001065988b4 chromedriver + 5769396\n18  chromedriver                        0x00000001065bcf89 chromedriver + 5918601\n19  chromedriver                        0x0000000106589ec4 chromedriver + 5709508\n20  chromedriver                        0x00000001065dd008 chromedriver + 6049800\n21  chromedriver                        0x00000001065dd1c7 chromedriver + 6050247\n22  chromedriver                        0x00000001065ec88e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717248630681,
+        "stop" : 1717248666737,
+        "duration" : 36056
+      }
+    }, {
+      "uid" : "b74baa958181202",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717248264141,
+        "stop" : 1717248331108,
+        "duration" : 66967
+      }
+    }, {
+      "uid" : "ea8f007a5c29cbca",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x000000010e11c6b8 chromedriver + 6149816\n1   chromedriver                        0x000000010e113cda chromedriver + 6114522\n2   chromedriver                        0x000000010dba0d5c chromedriver + 400732\n3   chromedriver                        0x000000010dba65a3 chromedriver + 423331\n4   chromedriver                        0x000000010dba834f chromedriver + 430927\n5   chromedriver                        0x000000010dba83fc chromedriver + 431100\n6   chromedriver                        0x000000010dbef76a chromedriver + 722794\n7   chromedriver                        0x000000010dbe2511 chromedriver + 668945\n8   chromedriver                        0x000000010dc10cb2 chromedriver + 859314\n9   chromedriver                        0x000000010dbe1fe8 chromedriver + 667624\n10  chromedriver                        0x000000010dc10e6e chromedriver + 859758\n11  chromedriver                        0x000000010dc300db chromedriver + 987355\n12  chromedriver                        0x000000010dc10a53 chromedriver + 858707\n13  chromedriver                        0x000000010dbe06d5 chromedriver + 661205\n14  chromedriver                        0x000000010dbe0f6e chromedriver + 663406\n15  chromedriver                        0x000000010e0ddcf0 chromedriver + 5893360\n16  chromedriver                        0x000000010e0e34bc chromedriver + 5915836\n17  chromedriver                        0x000000010e0bf8b4 chromedriver + 5769396\n18  chromedriver                        0x000000010e0e3f89 chromedriver + 5918601\n19  chromedriver                        0x000000010e0b0ec4 chromedriver + 5709508\n20  chromedriver                        0x000000010e104008 chromedriver + 6049800\n21  chromedriver                        0x000000010e1041c7 chromedriver + 6050247\n22  chromedriver                        0x000000010e11388e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717246691737,
+        "stop" : 1717246725380,
+        "duration" : 33643
+      }
+    }, {
+      "uid" : "bb9778ed433a4db8",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717246307940,
+        "stop" : 1717246381263,
+        "duration" : 73323
+      }
+    }, {
+      "uid" : "aad33d7b00ad780b",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717245974681,
+        "stop" : 1717246042658,
+        "duration" : 67977
+      }
+    }, {
+      "uid" : "c5a91a3ff6220ae2",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x00000001076ed6b8 chromedriver + 6149816\n1   chromedriver                        0x00000001076e4cda chromedriver + 6114522\n2   chromedriver                        0x0000000107171d5c chromedriver + 400732\n3   chromedriver                        0x00000001071775a3 chromedriver + 423331\n4   chromedriver                        0x000000010717934f chromedriver + 430927\n5   chromedriver                        0x00000001071793fc chromedriver + 431100\n6   chromedriver                        0x00000001071c076a chromedriver + 722794\n7   chromedriver                        0x00000001071b3511 chromedriver + 668945\n8   chromedriver                        0x00000001071e1cb2 chromedriver + 859314\n9   chromedriver                        0x00000001071b2fe8 chromedriver + 667624\n10  chromedriver                        0x00000001071e1e6e chromedriver + 859758\n11  chromedriver                        0x00000001072010db chromedriver + 987355\n12  chromedriver                        0x00000001071e1a53 chromedriver + 858707\n13  chromedriver                        0x00000001071b16d5 chromedriver + 661205\n14  chromedriver                        0x00000001071b1f6e chromedriver + 663406\n15  chromedriver                        0x00000001076aecf0 chromedriver + 5893360\n16  chromedriver                        0x00000001076b44bc chromedriver + 5915836\n17  chromedriver                        0x00000001076908b4 chromedriver + 5769396\n18  chromedriver                        0x00000001076b4f89 chromedriver + 5918601\n19  chromedriver                        0x0000000107681ec4 chromedriver + 5709508\n20  chromedriver                        0x00000001076d5008 chromedriver + 6049800\n21  chromedriver                        0x00000001076d51c7 chromedriver + 6050247\n22  chromedriver                        0x00000001076e488e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717245852476,
+        "stop" : 1717245879757,
+        "duration" : 27281
+      }
+    }, {
+      "uid" : "3f030df2e5cb3a89",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x000000010e9cf6b8 chromedriver + 6149816\n1   chromedriver                        0x000000010e9c6cda chromedriver + 6114522\n2   chromedriver                        0x000000010e453d5c chromedriver + 400732\n3   chromedriver                        0x000000010e429294 chromedriver + 225940\n4   chromedriver                        0x000000010e4cc6fd chromedriver + 894717\n5   chromedriver                        0x000000010e4e2a98 chromedriver + 985752\n6   chromedriver                        0x000000010e4c3a53 chromedriver + 858707\n7   chromedriver                        0x000000010e4936d5 chromedriver + 661205\n8   chromedriver                        0x000000010e493f6e chromedriver + 663406\n9   chromedriver                        0x000000010e990cf0 chromedriver + 5893360\n10  chromedriver                        0x000000010e9964bc chromedriver + 5915836\n11  chromedriver                        0x000000010e9728b4 chromedriver + 5769396\n12  chromedriver                        0x000000010e996f89 chromedriver + 5918601\n13  chromedriver                        0x000000010e963ec4 chromedriver + 5709508\n14  chromedriver                        0x000000010e9b7008 chromedriver + 6049800\n15  chromedriver                        0x000000010e9b71c7 chromedriver + 6050247\n16  chromedriver                        0x000000010e9c688e chromedriver + 6113422\n17  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717245767734,
+        "stop" : 1717245774743,
+        "duration" : 7009
+      }
+    }, {
+      "uid" : "d7501dac10030eb6",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717245476554,
+        "stop" : 1717245542922,
+        "duration" : 66368
+      }
+    }, {
+      "uid" : "4b6fc4bc164da70c",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.WebDriverException: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x000000010d9cd6c8 chromedriver + 6149832\n1   chromedriver                        0x000000010d9c4cea chromedriver + 6114538\n2   chromedriver                        0x000000010d451d5c chromedriver + 400732\n3   chromedriver                        0x000000010d449ab7 chromedriver + 367287\n4   chromedriver                        0x000000010d439364 chromedriver + 299876\n5   chromedriver                        0x000000010d43a92a chromedriver + 305450\n6   chromedriver                        0x000000010d43960a chromedriver + 300554\n7   chromedriver                        0x000000010d438bd9 chromedriver + 297945\n8   chromedriver                        0x000000010d438b7b chromedriver + 297851\n9   chromedriver                        0x000000010d436c23 chromedriver + 289827\n10  chromedriver                        0x000000010d436f3a chromedriver + 290618\n11  chromedriver                        0x000000010d4547b7 chromedriver + 411575\n12  chromedriver                        0x000000010d4e1da5 chromedriver + 990629\n13  chromedriver                        0x000000010d4c1cb2 chromedriver + 859314\n14  chromedriver                        0x000000010d4e10db chromedriver + 987355\n15  chromedriver                        0x000000010d4c1a53 chromedriver + 858707\n16  chromedriver                        0x000000010d4916d5 chromedriver + 661205\n17  chromedriver                        0x000000010d491f6e chromedriver + 663406\n18  chromedriver                        0x000000010d98ed00 chromedriver + 5893376\n19  chromedriver                        0x000000010d9944cc chromedriver + 5915852\n20  chromedriver                        0x000000010d9708c4 chromedriver + 5769412\n21  chromedriver                        0x000000010d994f99 chromedriver + 5918617\n22  chromedriver                        0x000000010d961ed4 chromedriver + 5709524\n23  chromedriver                        0x000000010d9b5018 chromedriver + 6049816\n24  chromedriver                        0x000000010d9b51d7 chromedriver + 6050263\n25  chromedriver                        0x000000010d9c489e chromedriver + 6113438\n26  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n27  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717245356710,
+        "stop" : 1717245356710,
+        "duration" : 0
+      }
+    }, {
+      "uid" : "8583390c05bff2aa",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717231883135,
+        "stop" : 1717231944588,
+        "duration" : 61453
+      }
+    }, {
+      "uid" : "354a14e45a46b0cb",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717231366650,
+        "stop" : 1717231432200,
+        "duration" : 65550
+      }
+    }, {
+      "uid" : "98ff190d385cf520",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x00000001069436b8 chromedriver + 6149816\n1   chromedriver                        0x000000010693acda chromedriver + 6114522\n2   chromedriver                        0x00000001063c7d5c chromedriver + 400732\n3   chromedriver                        0x000000010639d294 chromedriver + 225940\n4   chromedriver                        0x00000001064406fd chromedriver + 894717\n5   chromedriver                        0x0000000106456a98 chromedriver + 985752\n6   chromedriver                        0x0000000106437a53 chromedriver + 858707\n7   chromedriver                        0x00000001064076d5 chromedriver + 661205\n8   chromedriver                        0x0000000106407f6e chromedriver + 663406\n9   chromedriver                        0x0000000106904cf0 chromedriver + 5893360\n10  chromedriver                        0x000000010690a4bc chromedriver + 5915836\n11  chromedriver                        0x00000001068e68b4 chromedriver + 5769396\n12  chromedriver                        0x000000010690af89 chromedriver + 5918601\n13  chromedriver                        0x00000001068d7ec4 chromedriver + 5709508\n14  chromedriver                        0x000000010692b008 chromedriver + 6049800\n15  chromedriver                        0x000000010692b1c7 chromedriver + 6050247\n16  chromedriver                        0x000000010693a88e chromedriver + 6113422\n17  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717231284595,
+        "stop" : 1717231284596,
+        "duration" : 1
+      }
+    }, {
+      "uid" : "776ebffb76612d6d",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717231060197,
+        "stop" : 1717231127730,
+        "duration" : 67533
+      }
+    }, {
+      "uid" : "5c4440a4ce1ec274",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@id='UniqueMessageBody']\"}\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x000000010e9ff6b8 chromedriver + 6149816\n1   chromedriver                        0x000000010e9f6cda chromedriver + 6114522\n2   chromedriver                        0x000000010e483d5c chromedriver + 400732\n3   chromedriver                        0x000000010e4d0aa5 chromedriver + 715429\n4   chromedriver                        0x000000010e4d0bf1 chromedriver + 715761\n5   chromedriver                        0x000000010e515dd4 chromedriver + 998868\n6   chromedriver                        0x000000010e4f3cdd chromedriver + 859357\n7   chromedriver                        0x000000010e5130db chromedriver + 987355\n8   chromedriver                        0x000000010e4f3a53 chromedriver + 858707\n9   chromedriver                        0x000000010e4c36d5 chromedriver + 661205\n10  chromedriver                        0x000000010e4c3f6e chromedriver + 663406\n11  chromedriver                        0x000000010e9c0cf0 chromedriver + 5893360\n12  chromedriver                        0x000000010e9c64bc chromedriver + 5915836\n13  chromedriver                        0x000000010e9a28b4 chromedriver + 5769396\n14  chromedriver                        0x000000010e9c6f89 chromedriver + 5918601\n15  chromedriver                        0x000000010e993ec4 chromedriver + 5709508\n16  chromedriver                        0x000000010e9e7008 chromedriver + 6049800\n17  chromedriver                        0x000000010e9e71c7 chromedriver + 6050247\n18  chromedriver                        0x000000010e9f688e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717228864300,
+        "stop" : 1717228945113,
+        "duration" : 80813
+      }
+    }, {
+      "uid" : "626e19b73c7a0b1b",
+      "status" : "broken",
+      "statusDetails" : "IndexError: list index out of range",
+      "time" : {
+        "start" : 1717228641381,
+        "stop" : 1717228700720,
+        "duration" : 59339
+      }
+    }, {
+      "uid" : "222eff5843decb88",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'send_keys'",
+      "time" : {
+        "start" : 1717228357557,
+        "stop" : 1717228394172,
+        "duration" : 36615
+      }
+    }, {
+      "uid" : "6ccf5b8fdd9a0b51",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//input[@type='email']\"}\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x000000010eebe6b8 chromedriver + 6149816\n1   chromedriver                        0x000000010eeb5cda chromedriver + 6114522\n2   chromedriver                        0x000000010e942d5c chromedriver + 400732\n3   chromedriver                        0x000000010e98faa5 chromedriver + 715429\n4   chromedriver                        0x000000010e98fbf1 chromedriver + 715761\n5   chromedriver                        0x000000010e9d4dd4 chromedriver + 998868\n6   chromedriver                        0x000000010e9b2cdd chromedriver + 859357\n7   chromedriver                        0x000000010e9d20db chromedriver + 987355\n8   chromedriver                        0x000000010e9b2a53 chromedriver + 858707\n9   chromedriver                        0x000000010e9826d5 chromedriver + 661205\n10  chromedriver                        0x000000010e982f6e chromedriver + 663406\n11  chromedriver                        0x000000010ee7fcf0 chromedriver + 5893360\n12  chromedriver                        0x000000010ee854bc chromedriver + 5915836\n13  chromedriver                        0x000000010ee618b4 chromedriver + 5769396\n14  chromedriver                        0x000000010ee85f89 chromedriver + 5918601\n15  chromedriver                        0x000000010ee52ec4 chromedriver + 5709508\n16  chromedriver                        0x000000010eea6008 chromedriver + 6049800\n17  chromedriver                        0x000000010eea61c7 chromedriver + 6050247\n18  chromedriver                        0x000000010eeb588e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717228213164,
+        "stop" : 1717228244207,
+        "duration" : 31043
+      }
+    }, {
+      "uid" : "3af4741b08986134",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.JavascriptException: Message: javascript error: {\"status\":32,\"value\":\"Unable to locate an element with the xpath expression (//div[contains(@role, 'search')] because of the following error:\\nSyntaxError: Failed to execute 'evaluate' on 'Document': The string '(//div[contains(@role, 'search')]' is not a valid XPath expression.\"}\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x000000010f2aa6b8 chromedriver + 6149816\n1   chromedriver                        0x000000010f2a1cda chromedriver + 6114522\n2   chromedriver                        0x000000010ed2ed5c chromedriver + 400732\n3   chromedriver                        0x000000010ed345a3 chromedriver + 423331\n4   chromedriver                        0x000000010ed3634f chromedriver + 430927\n5   chromedriver                        0x000000010ed363fc chromedriver + 431100\n6   chromedriver                        0x000000010ed7b8ad chromedriver + 714925\n7   chromedriver                        0x000000010ed7bbf1 chromedriver + 715761\n8   chromedriver                        0x000000010edc0dd4 chromedriver + 998868\n9   chromedriver                        0x000000010ed9ecdd chromedriver + 859357\n10  chromedriver                        0x000000010edbe0db chromedriver + 987355\n11  chromedriver                        0x000000010ed9ea53 chromedriver + 858707\n12  chromedriver                        0x000000010ed6e6d5 chromedriver + 661205\n13  chromedriver                        0x000000010ed6ef6e chromedriver + 663406\n14  chromedriver                        0x000000010f26bcf0 chromedriver + 5893360\n15  chromedriver                        0x000000010f2714bc chromedriver + 5915836\n16  chromedriver                        0x000000010f24d8b4 chromedriver + 5769396\n17  chromedriver                        0x000000010f271f89 chromedriver + 5918601\n18  chromedriver                        0x000000010f23eec4 chromedriver + 5709508\n19  chromedriver                        0x000000010f292008 chromedriver + 6049800\n20  chromedriver                        0x000000010f2921c7 chromedriver + 6050247\n21  chromedriver                        0x000000010f2a188e chromedriver + 6113422\n22  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n23  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717227819218,
+        "stop" : 1717227877480,
+        "duration" : 58262
+      }
+    }, {
+      "uid" : "8db6f632b375f71f",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'list' object has no attribute 'click'",
+      "time" : {
+        "start" : 1717227664223,
+        "stop" : 1717227701396,
+        "duration" : 37173
+      }
+    }, {
+      "uid" : "753f126a227a087e",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'list' object has no attribute 'click'",
+      "time" : {
+        "start" : 1717227372967,
+        "stop" : 1717227402268,
+        "duration" : 29301
+      }
+    }, {
+      "uid" : "beadd10658bbfd37",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.TimeoutException: Message:",
+      "time" : {
+        "start" : 1717227254863,
+        "stop" : 1717227275639,
+        "duration" : 20776
+      }
+    }, {
+      "uid" : "4ee5f2e49f9b51ad",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.TimeoutException: Message:",
+      "time" : {
+        "start" : 1717226868253,
+        "stop" : 1717226926102,
+        "duration" : 57849
+      }
+    }, {
+      "uid" : "5b213a5e6bafbbf8",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.TimeoutException: Message:",
+      "time" : {
+        "start" : 1717226762355,
+        "stop" : 1717226783700,
+        "duration" : 21345
+      }
+    }, {
+      "uid" : "bd35aa3bdc61db2f",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.TimeoutException: Message: \nStacktrace:\n0   chromedriver                        0x000000010340f6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000103406cda chromedriver + 6114522\n2   chromedriver                        0x0000000102e93d5c chromedriver + 400732\n3   chromedriver                        0x0000000102ee0aa5 chromedriver + 715429\n4   chromedriver                        0x0000000102ee0bf1 chromedriver + 715761\n5   chromedriver                        0x0000000102f25dd4 chromedriver + 998868\n6   chromedriver                        0x0000000102f03cdd chromedriver + 859357\n7   chromedriver                        0x0000000102f230db chromedriver + 987355\n8   chromedriver                        0x0000000102f03a53 chromedriver + 858707\n9   chromedriver                        0x0000000102ed36d5 chromedriver + 661205\n10  chromedriver                        0x0000000102ed3f6e chromedriver + 663406\n11  chromedriver                        0x00000001033d0cf0 chromedriver + 5893360\n12  chromedriver                        0x00000001033d64bc chromedriver + 5915836\n13  chromedriver                        0x00000001033b28b4 chromedriver + 5769396\n14  chromedriver                        0x00000001033d6f89 chromedriver + 5918601\n15  chromedriver                        0x00000001033a3ec4 chromedriver + 5709508\n16  chromedriver                        0x00000001033f7008 chromedriver + 6049800\n17  chromedriver                        0x00000001033f71c7 chromedriver + 6050247\n18  chromedriver                        0x000000010340688e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717226115872,
+        "stop" : 1717226168073,
+        "duration" : 52201
+      }
+    }, {
+      "uid" : "67450383fab2fd13",
+      "status" : "broken",
+      "statusDetails" : "urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=51391): Max retries exceeded with url: /session/e5ead8ff9b5105912f939e6b34d57d61/execute/sync (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x109fd1590>: Failed to establish a new connection: [Errno 61] Connection refused'))",
+      "time" : {
+        "start" : 1717226037757,
+        "stop" : 1717226037760,
+        "duration" : 3
+      }
+    }, {
+      "uid" : "dd0651f7b9c55638",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x000000010580c6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000105803cda chromedriver + 6114522\n2   chromedriver                        0x0000000105290d5c chromedriver + 400732\n3   chromedriver                        0x00000001052965a3 chromedriver + 423331\n4   chromedriver                        0x000000010529834f chromedriver + 430927\n5   chromedriver                        0x00000001052983fc chromedriver + 431100\n6   chromedriver                        0x00000001052de6a5 chromedriver + 718501\n7   chromedriver                        0x00000001052d529f chromedriver + 680607\n8   chromedriver                        0x0000000105300cb2 chromedriver + 859314\n9   chromedriver                        0x00000001052d1fe8 chromedriver + 667624\n10  chromedriver                        0x0000000105300e6e chromedriver + 859758\n11  chromedriver                        0x00000001053200db chromedriver + 987355\n12  chromedriver                        0x0000000105300a53 chromedriver + 858707\n13  chromedriver                        0x00000001052d06d5 chromedriver + 661205\n14  chromedriver                        0x00000001052d0f6e chromedriver + 663406\n15  chromedriver                        0x00000001057cdcf0 chromedriver + 5893360\n16  chromedriver                        0x00000001057d34bc chromedriver + 5915836\n17  chromedriver                        0x00000001057af8b4 chromedriver + 5769396\n18  chromedriver                        0x00000001057d3f89 chromedriver + 5918601\n19  chromedriver                        0x00000001057a0ec4 chromedriver + 5709508\n20  chromedriver                        0x00000001057f4008 chromedriver + 6049800\n21  chromedriver                        0x00000001057f41c7 chromedriver + 6050247\n22  chromedriver                        0x000000010580388e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717225605133,
+        "stop" : 1717225644292,
+        "duration" : 39159
+      }
+    }, {
+      "uid" : "28dcdc6cce539752",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=125.0.6422.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception\nStacktrace:\n0   chromedriver                        0x000000010c32c6b8 chromedriver + 6149816\n1   chromedriver                        0x000000010c323cda chromedriver + 6114522\n2   chromedriver                        0x000000010bdb0d5c chromedriver + 400732\n3   chromedriver                        0x000000010bdb65a3 chromedriver + 423331\n4   chromedriver                        0x000000010bdb834f chromedriver + 430927\n5   chromedriver                        0x000000010bdb83fc chromedriver + 431100\n6   chromedriver                        0x000000010bdff76a chromedriver + 722794\n7   chromedriver                        0x000000010bdf2511 chromedriver + 668945\n8   chromedriver                        0x000000010be20cb2 chromedriver + 859314\n9   chromedriver                        0x000000010bdf1fe8 chromedriver + 667624\n10  chromedriver                        0x000000010be20e6e chromedriver + 859758\n11  chromedriver                        0x000000010be400db chromedriver + 987355\n12  chromedriver                        0x000000010be20a53 chromedriver + 858707\n13  chromedriver                        0x000000010bdf06d5 chromedriver + 661205\n14  chromedriver                        0x000000010bdf0f6e chromedriver + 663406\n15  chromedriver                        0x000000010c2edcf0 chromedriver + 5893360\n16  chromedriver                        0x000000010c2f34bc chromedriver + 5915836\n17  chromedriver                        0x000000010c2cf8b4 chromedriver + 5769396\n18  chromedriver                        0x000000010c2f3f89 chromedriver + 5918601\n19  chromedriver                        0x000000010c2c0ec4 chromedriver + 5709508\n20  chromedriver                        0x000000010c314008 chromedriver + 6049800\n21  chromedriver                        0x000000010c3141c7 chromedriver + 6050247\n22  chromedriver                        0x000000010c32388e chromedriver + 6113422\n23  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717225356407,
+        "stop" : 1717225372912,
+        "duration" : 16505
+      }
+    }, {
+      "uid" : "442433925b71ed23",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=125.0.6422.112)\nStacktrace:\n0   chromedriver                        0x0000000105a666b8 chromedriver + 6149816\n1   chromedriver                        0x0000000105a5dcda chromedriver + 6114522\n2   chromedriver                        0x00000001054ead5c chromedriver + 400732\n3   chromedriver                        0x00000001054c0294 chromedriver + 225940\n4   chromedriver                        0x00000001055636fd chromedriver + 894717\n5   chromedriver                        0x0000000105579a98 chromedriver + 985752\n6   chromedriver                        0x000000010555aa53 chromedriver + 858707\n7   chromedriver                        0x000000010552a6d5 chromedriver + 661205\n8   chromedriver                        0x000000010552af6e chromedriver + 663406\n9   chromedriver                        0x0000000105a27cf0 chromedriver + 5893360\n10  chromedriver                        0x0000000105a2d4bc chromedriver + 5915836\n11  chromedriver                        0x0000000105a098b4 chromedriver + 5769396\n12  chromedriver                        0x0000000105a2df89 chromedriver + 5918601\n13  chromedriver                        0x00000001059faec4 chromedriver + 5709508\n14  chromedriver                        0x0000000105a4e008 chromedriver + 6049800\n15  chromedriver                        0x0000000105a4e1c7 chromedriver + 6050247\n16  chromedriver                        0x0000000105a5d88e chromedriver + 6113422\n17  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717225250221,
+        "stop" : 1717225259423,
+        "duration" : 9202
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "1e8a4ab89f27f0b4.json",
+  "parameterValues" : [ ]
+}
